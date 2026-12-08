@@ -4299,5 +4299,91 @@
       "alertas_dossie": []
     },
     "publicacoes": {}
+  },
+  {
+    "id": "20261207-220805-sobe-6-2-o-que-muda-na-sua-conta",
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-07T22:08:05.267750-03:00",
+    "formato": "short",
+    "horario_publicacao": "2026-12-08T07:30:00-03:00",
+    "categoria": "reajuste_tarifa",
+    "chave": "reajuste:EQUATORIAL PI:2026-12-02",
+    "partes": [],
+    "titulo": "sobe 6,2%: o que muda na sua conta",
+    "texto_falado": "Notou que sua conta de luz subiu quase 6% neste mês? A tarifa residencial convencional da Equatorial Piauí agora é R$ 1,01 por kWh, segundo a ANEEL. Antes era R$ 0,95/kWh; o aumento de 6,2% eleva o custo por energia. Para 150 kWh, a conta sobe de R$ 142,00 para R$ 150,80, diferença de R$ 8,79. Confira na sua conta se a tarifa aplicada é a residencial convencional ou outra, e compare. Sua conta subiu? Salve este vídeo para consultar quando a conta chegar.",
+    "legenda": {
+      "social": "A nova tarifa da Equatorial Piauí passou de R$ 0,95/kWh para R$ 1,01/kWh, alta de 6,2%. Para quem consome 150 kWh, a diferença é cerca de R$ 8,79 por mês. Verifique se a tarifa que aparece na sua conta é a residencial convencional ou outra. Fonte: ANEEL\n\n⚠️ Tarifa residencial convencional, sem impostos (ICMS, PIS/Cofins) e sem bandeira; a sua pode variar (tarifa social, Tarifa Branca). Fonte: ANEEL.\n\nNarração e roteiro produzidos com auxílio de IA e revisados por verificação de fatos.\n\n#tarifa #energia #contadeluz #EquatorialPiauí #economia #energiasolar",
+      "youtube": "A nova tarifa da Equatorial Piauí passou de R$ 0,95/kWh para R$ 1,01/kWh, alta de 6,2%. Para quem consome 150 kWh, a diferença é cerca de R$ 8,79 por mês. Verifique se a tarifa que aparece na sua conta é a residencial convencional ou outra. Fonte: ANEEL\n\n⚠️ Tarifa residencial convencional, sem impostos (ICMS, PIS/Cofins) e sem bandeira; a sua pode variar (tarifa social, Tarifa Branca). Fonte: ANEEL.\n\nFontes:\nhttps://dadosabertos.aneel.gov.br/dataset/tarifas-distribuidoras-energia-eletrica\n\nNarração e roteiro produzidos com auxílio de IA e revisados por verificação de fatos.\n\n#tarifa #energia #contadeluz #EquatorialPiauí #economia #energiasolar"
+    },
+    "rotulo_ia": true,
+    "voz": "Algenib (curioso_animado)",
+    "video": {
+      "modo": "github_release",
+      "asset_id": 848136228,
+      "nome": "20261207-220805-sobe-6-2-o-que-muda-na-sua-conta.mp4"
+    },
+    "capa": null,
+    "ia_redator": "cloudflare/@cf/openai/gpt-oss-120b",
+    "ia_verificador": "cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "qc": {
+      "ok": true,
+      "problemas": [],
+      "info": {
+        "duracao_s": 41.6,
+        "lufs": -14.01,
+        "fala_confere": 0.81,
+        "cortes_rapidos": false
+      }
+    },
+    "equipe": {
+      "decisao": "APROVADO",
+      "resumo": "✅ 🔎 Checador de fatos: APROVAR (nota -, 0 obrigatório(s), 0 observação(ões))\n✅ ⚖️ Revisor jurídico e de políticas: APROVAR (nota -, 0 obrigatório(s), 0 observação(ões))\n✅ ✍️ Revisor de qualidade: APROVAR (nota 8, 0 obrigatório(s), 0 observação(ões))\n✅ 🌐 Pesquisador (internet e padrão brasileiro): APROVAR (nota -, 0 obrigatório(s), 0 observação(ões)) · sem fontes na internet desta vez\n👔 Editor-chefe: APROVADO",
+      "rodadas": 1,
+      "alertas_dossie": []
+    },
+    "publicacoes": {}
+  },
+  {
+    "id": "20261207-221147-sobe-22-entenda-o-novo-valor-por-kwh",
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-07T22:11:47.640632-03:00",
+    "formato": "short",
+    "horario_publicacao": "2026-12-08T11:30:00-03:00",
+    "categoria": "reajuste_tarifa",
+    "chave": "reajuste:CEEE-D:2026-11-22",
+    "partes": [],
+    "titulo": "sobe 22%: entenda o novo valor por kWh",
+    "texto_falado": "Sua conta pode ficar 22% mais cara sem mudar nada? A CEEE Equatorial agora cobra R$ 1,00 por kWh, antes era R$ 0,82, ANEEL. Para 150 kWh, a conta sobe de R$ 123,30 para R$ 150,64, diferença de R$ 27,34. Confira a tarifa na conta; lembre: residencial convencional sem ICMS, PIS/Cofins, sem bandeira, sua pode variar. Sua conta subiu com a nova tarifa? Salve este vídeo para consultar quando a conta chegar. Sua tarifa pode ser social ou branca; verifique a classificação na fatura.",
+    "legenda": {
+      "social": "A CEEE Equatorial (RS) aumentou a tarifa residencial convencional para R$ 1,00/kWh, 22,2% acima do valor anterior de R$ 0,82/kWh. Em um consumo de 150 kWh, a diferença chega a R$ 27,34 por mês. Lembre‑se: o valor apresentado é tarifa residencial convencional, sem impostos (ICMS, PIS/Cofins) e sem bandeira; a sua pode variar (tarifa social, branca). Fonte: ANEEL.\n\n⚠️ Tarifa residencial convencional, sem impostos (ICMS, PIS/Cofins) e sem bandeira; a sua pode variar (tarifa social, Tarifa Branca). Fonte: ANEEL.\n\n#contadeluz #tarifaenergia #CEEEEquatorial #economia #energia #energiasolar",
+      "youtube": "A CEEE Equatorial (RS) aumentou a tarifa residencial convencional para R$ 1,00/kWh, 22,2% acima do valor anterior de R$ 0,82/kWh. Em um consumo de 150 kWh, a diferença chega a R$ 27,34 por mês. Lembre‑se: o valor apresentado é tarifa residencial convencional, sem impostos (ICMS, PIS/Cofins) e sem bandeira; a sua pode variar (tarifa social, branca). Fonte: ANEEL.\n\n⚠️ Tarifa residencial convencional, sem impostos (ICMS, PIS/Cofins) e sem bandeira; a sua pode variar (tarifa social, Tarifa Branca). Fonte: ANEEL.\n\nFontes:\nhttps://dadosabertos.aneel.gov.br/dataset/tarifas-distribuidoras-energia-eletrica\n\n#contadeluz #tarifaenergia #CEEEEquatorial #economia #energia #energiasolar"
+    },
+    "rotulo_ia": false,
+    "voz": "Fenrir (apresentador_firme)",
+    "video": {
+      "modo": "github_release",
+      "asset_id": 848158093,
+      "nome": "20261207-221147-sobe-22-entenda-o-novo-valor-por-kwh.mp4"
+    },
+    "capa": null,
+    "ia_redator": "cloudflare/@cf/openai/gpt-oss-120b",
+    "ia_verificador": "cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "qc": {
+      "ok": true,
+      "problemas": [],
+      "info": {
+        "duracao_s": 49.1,
+        "lufs": -14.54,
+        "fala_confere": 0.84,
+        "cortes_rapidos": true
+      }
+    },
+    "equipe": {
+      "decisao": "APROVADO",
+      "resumo": "✅ 🔎 Checador de fatos: APROVAR (nota -, 0 obrigatório(s), 0 observação(ões))\n✅ ⚖️ Revisor jurídico e de políticas: APROVAR (nota 10, 0 obrigatório(s), 0 observação(ões))\n✅ ✍️ Revisor de qualidade: APROVAR (nota 8, 0 obrigatório(s), 0 observação(ões))\n✅ 🌐 Pesquisador (internet e padrão brasileiro): APROVAR (nota 8, 0 obrigatório(s), 0 observação(ões)) · 3 fonte(s) consultada(s)\n👔 Editor-chefe: APROVADO",
+      "rodadas": 3,
+      "alertas_dossie": []
+    },
+    "publicacoes": {}
   }
 ]
