@@ -1,61 +1,5 @@
 [
   {
-    "tema": "Quanto custa o chuveiro na tarifa da CEEE Equatorial",
-    "chave": "calc:chuveiro:CEEE-D",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o chuveiro elétrico por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 5%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-10-19T22:44:20.920256"
-  },
-  {
-    "tema": "Quanto custa o ar na tarifa da Equatorial Piauí",
-    "chave": "calc:ar:EQUATORIAL PI",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 5%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-10-19T22:47:32.787062"
-  },
-  {
-    "tema": "Quanto custa o ferro na tarifa da EDP São Paulo",
-    "chave": "calc:ferro:EDP SP",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ferro de passar por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 5%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [🌐 Pesquisador (internet e padrão brasileiro)] “EDP São Paulo”: A EDP é uma empresa portuguesa e não tem uma filial chamada EDP São Paulo. No Brasil, a empresa é conhecida como EDP Brasil. (fonte: https://pt.wikipedia.org/wiki/EDP). Correção: EDP Brasil",
-    "em": "2026-10-20T22:13:18.281511"
-  },
-  {
-    "tema": "Quanto custa o ar na tarifa da Enel Rio",
-    "chave": "calc:ar:ENEL RJ",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 8%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [🌐 Pesquisador (internet e padrão brasileiro)] “A Enel Rio cobra R$ 1,061/kWh na tarifa residencial convencional”: A Enel Distribuição Ceará é a empresa de distribuição de energia elétrica com atuação em todo o estado do Ceará, mas não é mencionada como Enel Rio (fonte: https://pt.wikipedia.org/wiki/Enel_Distribui%C3%A7%C3%A3o_Cear%C3%A1). Correção: A Enel Distribuição Ceará cobra...",
-    "em": "2026-10-20T22:17:08.808737"
-  },
-  {
-    "tema": "Quanto custa o ar na tarifa da Neoenergia Coelba",
-    "chave": "calc:ar:COELBA",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 6%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-10-20T22:34:00.594807"
-  },
-  {
-    "tema": "Quanto custa o ar na tarifa da CPFL Paulista",
-    "chave": "calc:ar:CPFL-PAULISTA",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [🔎 Checador de fatos] “24”: o número 24 não está no dossiê. Correção: remova ou troque por um número que esteja no dossiê\n- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 13%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-10-20T22:38:27.944873"
-  },
-  {
-    "tema": "A taxa mínima da conta de luz na Enel Ceará",
-    "chave": "taxamin:ENEL CE",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [🔎 Checador de fatos] “A Enel Brasil cobra consumo mínimo de 30 kWh monofásico, 50 kWh bifásico ou 100 kWh trifásico (ANEEL).”: O dossiê menciona Enel Ceará, não Enel Brasil.. Correção: A Enel Ceará cobra consumo mínimo de 30 kWh monofásico, 50 kWh bifásico ou 100 kWh trifásico (ANEEL).\n- [✍️ Revisor de qualidade] “Por que sua conta tem taxa mínima mesmo sem usar energia?”: muito parecido com um post anterior (semelhança 11%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [✍️ Revisor de qualidade] “Por que sua conta tem taxa mínima?”: muito parecido com um post anterior (semelhança 4%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-10-20T22:42:35.493689"
-  },
-  {
-    "tema": "Quanto custa o ar na tarifa da Energisa Tocantins",
-    "chave": "calc:ar:ETO",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 8%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-10-20T22:48:39.408621"
-  },
-  {
     "tema": "Quanto custa o ar na tarifa da Energisa Rondônia",
     "chave": "calc:ar:ERO",
     "decisao": "AJUSTAR",
@@ -1398,5 +1342,61 @@
     "decisao": "AJUSTAR",
     "correcoes": "- [🔎 Checador de fatos] “40”: o número 40 não está no dossiê. Correção: remova ou troque por um número que esteja no dossiê\n- [✍️ Revisor de qualidade] “Quanto gasta o chuveiro elétrico por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 14%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
     "em": "2026-12-09T22:38:52.951875"
+  },
+  {
+    "tema": "Quanto custa o chuveiro na tarifa da Neoenergia Cosern",
+    "chave": "calc:chuveiro:COSERN",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o chuveiro elétrico por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 8%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [✍️ Revisor de qualidade] “-”: verificador indisponível ('NoneType' object is not iterable). Correção: tentar de novo mais tarde",
+    "em": "2026-12-10T22:11:49.780619"
+  },
+  {
+    "tema": "Quanto custa o airfryer na tarifa da CEA Equatorial",
+    "chave": "calc:airfryer:CEA",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta a air fryer por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 4%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
+    "em": "2026-12-10T22:14:05.990437"
+  },
+  {
+    "tema": "Quanto custa o ar na tarifa da Enel São Paulo",
+    "chave": "calc:ar:ELETROPAULO",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 11%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [✍️ Revisor de qualidade] “-”: verificador indisponível ('NoneType' object is not iterable). Correção: tentar de novo mais tarde",
+    "em": "2026-12-10T22:18:37.855730"
+  },
+  {
+    "tema": "Quanto custa o ferro na tarifa da Light",
+    "chave": "calc:ferro:LIGHT SESA",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ferro de passar por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 5%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [✍️ Revisor de qualidade] “-”: verificador indisponível ('NoneType' object is not iterable). Correção: tentar de novo mais tarde",
+    "em": "2026-12-10T22:21:31.077920"
+  },
+  {
+    "tema": "Quanto custa o ar na tarifa da Neoenergia Cosern",
+    "chave": "calc:ar:COSERN",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 9%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
+    "em": "2026-12-10T22:24:38.703147"
+  },
+  {
+    "tema": "Quanto custa o ar na tarifa da Energisa Sergipe",
+    "chave": "calc:ar:ESE",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [🔎 Checador de fatos] “-”: verificador indisponível ('NoneType' object is not iterable). Correção: tentar de novo mais tarde\n- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 8%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [✍️ Revisor de qualidade] “-”: verificador indisponível ('NoneType' object is not iterable). Correção: tentar de novo mais tarde",
+    "em": "2026-12-10T22:27:26.983619"
+  },
+  {
+    "tema": "Quanto custa o ar na tarifa da Neoenergia Elektro",
+    "chave": "calc:ar:ELEKTRO",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 9%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
+    "em": "2026-12-10T22:32:18.336828"
+  },
+  {
+    "tema": "Quanto custa o ar na tarifa da Enel São Paulo",
+    "chave": "calc:ar:ELETROPAULO",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [🔎 Checador de fatos] “-”: verificador indisponível ('NoneType' object is not iterable). Correção: tentar de novo mais tarde\n- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 6%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
+    "em": "2026-12-10T22:35:11.238015"
   }
 ]
