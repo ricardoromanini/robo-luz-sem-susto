@@ -4302,7 +4302,7 @@
   },
   {
     "id": "20261207-220805-sobe-6-2-o-que-muda-na-sua-conta",
-    "status": "aguardando_aprovacao",
+    "status": "expirado",
     "criado_em": "2026-12-07T22:08:05.267750-03:00",
     "formato": "short",
     "horario_publicacao": "2026-12-08T07:30:00-03:00",
@@ -4345,7 +4345,7 @@
   },
   {
     "id": "20261207-221147-sobe-22-entenda-o-novo-valor-por-kwh",
-    "status": "aguardando_aprovacao",
+    "status": "expirado",
     "criado_em": "2026-12-07T22:11:47.640632-03:00",
     "formato": "short",
     "horario_publicacao": "2026-12-08T11:30:00-03:00",
