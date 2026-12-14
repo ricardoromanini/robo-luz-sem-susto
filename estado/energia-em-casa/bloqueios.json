@@ -1,40 +1,5 @@
 [
   {
-    "tema": "Quanto custa o ferro na tarifa da Cemig",
-    "chave": "calc:ferro:CEMIG-D",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [🔎 Checador de fatos] “até R$5 por mês”: o cálculo apresentado no texto resulta em R$ 4,65 por mês, antes de impostos e bandeira, e não há informação sobre o valor exato com impostos e bandeira. Correção: remover a afirmação ou reescrever para refletir a incerteza sobre o valor final com impostos e bandeira\n- [✍️ Revisor de qualidade] “Quanto gasta o ferro de passar por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 9%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-10-22T22:29:28.682948"
-  },
-  {
-    "tema": "Quanto custa o ar na tarifa da Celesc",
-    "chave": "calc:ar:CELESC",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 7%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-10-22T22:34:26.145520"
-  },
-  {
-    "tema": "Quanto custa o ferro na tarifa da Energisa Acre",
-    "chave": "calc:ferro:EAC",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ferro de passar por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 11%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-10-22T22:39:01.600461"
-  },
-  {
-    "tema": "Quanto custa o chuveiro na tarifa da Celesc",
-    "chave": "calc:chuveiro:CELESC",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o chuveiro elétrico por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 7%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-10-22T22:42:29.834237"
-  },
-  {
-    "tema": "Quanto custa o chuveiro na tarifa da RGE",
-    "chave": "calc:chuveiro:RGE",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o chuveiro elétrico por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 5%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-10-22T22:48:16.839528"
-  },
-  {
     "tema": "Quanto custa o ferro na tarifa da Copel",
     "chave": "calc:ferro:COPEL-DIS",
     "decisao": "AJUSTAR",
@@ -1398,5 +1363,40 @@
     "decisao": "AJUSTAR",
     "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 6%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
     "em": "2026-12-12T22:23:50.068002"
+  },
+  {
+    "tema": "Quanto custa o ferro na tarifa da EDP Espírito Santo",
+    "chave": "calc:ferro:EDP ES",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [🔎 Checador de fatos] “-”: verificador indisponível ('NoneType' object is not iterable). Correção: tentar de novo mais tarde\n- [✍️ Revisor de qualidade] “Quanto gasta o ferro de passar por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 9%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
+    "em": "2026-12-13T22:12:22.921496"
+  },
+  {
+    "tema": "Quanto custa o ar na tarifa da Energisa Paraíba",
+    "chave": "calc:ar:EPB",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 9%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [✍️ Revisor de qualidade] “-”: verificador indisponível ('NoneType' object is not iterable). Correção: tentar de novo mais tarde",
+    "em": "2026-12-13T22:16:18.995908"
+  },
+  {
+    "tema": "Quanto custa o ar na tarifa da Enel São Paulo",
+    "chave": "calc:ar:ELETROPAULO",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 8%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
+    "em": "2026-12-13T22:19:33.759340"
+  },
+  {
+    "tema": "Quanto custa o ferro na tarifa da EDP Espírito Santo",
+    "chave": "calc:ferro:EDP ES",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ferro de passar por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 6%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
+    "em": "2026-12-13T22:27:58.581847"
+  },
+  {
+    "tema": "Quanto custa o ar na tarifa da Energisa Mato Grosso do Sul",
+    "chave": "calc:ar:EMS",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 7%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
+    "em": "2026-12-13T22:31:14.840885"
   }
 ]

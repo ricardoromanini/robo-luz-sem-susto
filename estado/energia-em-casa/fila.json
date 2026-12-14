@@ -4385,5 +4385,48 @@
       "alertas_dossie": []
     },
     "publicacoes": {}
+  },
+  {
+    "id": "20261213-221252-quanto-podem-variar-as-tarifas-de-energi",
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-13T22:12:52.948421-03:00",
+    "formato": "short",
+    "horario_publicacao": "2026-12-14T07:30:00-03:00",
+    "categoria": "ranking",
+    "chave": "ranking:2026-12",
+    "partes": [],
+    "titulo": "Quanto podem variar as tarifas de energia no Brasil?",
+    "texto_falado": "Sua conta de luz pode estar 51% mais cara que a mais barata do Brasil? Enel Rio cobra R$ 1,061/kWh; Enel Ceará paga R$ 0,702/kWh, ANEEL. A tarifa cara é 51% maior que a barata, basta dividir os valores. Essas tarifas são residenciais convencionais, sem ICMS, PIS/Cofins e bandeira; verifique sua. Veja seu kWh na conta; se superar R$ 1,00, busque tarifa mais barata. Qual a sua tarifa por kWh? Salve este vídeo para consultar quando a conta chegar.",
+    "legenda": {
+      "social": "Descubra a diferença entre as tarifas de energia mais caras e as mais baratas do país. A Enel Rio cobra R$ 1,061 por kWh, enquanto a Enel Ceará paga R$ 0,702. A tarifa mais cara pode ser 51 % mais alta que a mais barata. Verifique seu consumo e procure opções mais econômicas. Fonte: ANEEL.\n\n⚠️ Tarifa residencial convencional, sem impostos (ICMS, PIS/Cofins) e sem bandeira; a sua pode variar (tarifa social, Tarifa Branca). Fonte: ANEEL.\n\nNarração e roteiro produzidos com auxílio de IA e revisados por verificação de fatos.\n\n#contadeluz #tarifasdeenergia #economia #energia #ANEEL #energiasolar",
+      "youtube": "Descubra a diferença entre as tarifas de energia mais caras e as mais baratas do país. A Enel Rio cobra R$ 1,061 por kWh, enquanto a Enel Ceará paga R$ 0,702. A tarifa mais cara pode ser 51 % mais alta que a mais barata. Verifique seu consumo e procure opções mais econômicas. Fonte: ANEEL.\n\n⚠️ Tarifa residencial convencional, sem impostos (ICMS, PIS/Cofins) e sem bandeira; a sua pode variar (tarifa social, Tarifa Branca). Fonte: ANEEL.\n\nFontes:\nhttps://dadosabertos.aneel.gov.br/dataset/tarifas-distribuidoras-energia-eletrica\n\nNarração e roteiro produzidos com auxílio de IA e revisados por verificação de fatos.\n\n#contadeluz #tarifasdeenergia #economia #energia #ANEEL #energiasolar"
+    },
+    "rotulo_ia": true,
+    "voz": "Algenib (apresentador_firme)",
+    "video": {
+      "modo": "github_release",
+      "asset_id": 877238095,
+      "nome": "20261213-221252-quanto-podem-variar-as-tarifas-de-energi.mp4"
+    },
+    "capa": null,
+    "ia_redator": "cloudflare/@cf/openai/gpt-oss-120b",
+    "ia_verificador": "cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "qc": {
+      "ok": true,
+      "problemas": [],
+      "info": {
+        "duracao_s": 40.6,
+        "lufs": -13.8,
+        "fala_confere": 0.86,
+        "cortes_rapidos": false
+      }
+    },
+    "equipe": {
+      "decisao": "APROVADO",
+      "resumo": "✅ 🔎 Checador de fatos: APROVAR (nota -, 0 obrigatório(s), 0 observação(ões))\n✅ ⚖️ Revisor jurídico e de políticas: APROVAR (nota -, 0 obrigatório(s), 0 observação(ões))\n✅ ✍️ Revisor de qualidade: APROVAR (nota 8, 0 obrigatório(s), 0 observação(ões))\n✅ 🌐 Pesquisador (internet e padrão brasileiro): APROVAR (nota -, 0 obrigatório(s), 0 observação(ões)) · sem fontes na internet desta vez\n👔 Editor-chefe: APROVADO",
+      "rodadas": 2,
+      "alertas_dossie": []
+    },
+    "publicacoes": {}
   }
 ]
