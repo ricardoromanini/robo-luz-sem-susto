@@ -4428,5 +4428,48 @@
       "alertas_dossie": []
     },
     "publicacoes": {}
+  },
+  {
+    "id": "20261214-221814-dezembro-de-2026-tem-bandeira-verde-ente",
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-14T22:18:14.600455-03:00",
+    "formato": "short",
+    "horario_publicacao": "2026-12-15T07:30:00-03:00",
+    "categoria": "bandeira",
+    "chave": "bandeira:2026-12",
+    "partes": [],
+    "titulo": "Dezembro de 2026 tem bandeira verde: entenda o efeito na sua conta",
+    "texto_falado": "Sua conta de luz vai subir em dezembro? Veja a verdade em poucos segundos. A bandeira tarifária de dezembro de 2026 é verde, sem acréscimo antes de impostos; Fonte: ANEEL. Verde não adiciona custo; amarela cobraria cerca de R$ 1,89 por cada 100 kWh. Confira a bandeira na sua fatura; se estiver verde, não espere aumento inesperado. Nos últimos doze meses, a bandeira verde apareceu em sete meses, amarela em cinco. Sua bandeira mudou este mês? Salve este vídeo para consultar quando a conta chegar.",
+    "legenda": {
+      "social": "A bandeira verde de dezembro de 2026 significa que não há acréscimo antes de impostos na sua conta de luz. Se a sua fatura mostrar verde, não espere aumento extra. Caso veja amarelo, o custo extra seria cerca de R$ 1,89 a cada 100 kWh. Fonte: ANEEL.\n\n⚠️ Acréscimo antes de impostos. Fonte: ANEEL.\n\n#bandeiraverde #contadeluz #energia #energiasolar #economia",
+      "youtube": "A bandeira verde de dezembro de 2026 significa que não há acréscimo antes de impostos na sua conta de luz. Se a sua fatura mostrar verde, não espere aumento extra. Caso veja amarelo, o custo extra seria cerca de R$ 1,89 a cada 100 kWh. Fonte: ANEEL.\n\n⚠️ Acréscimo antes de impostos. Fonte: ANEEL.\n\nFontes:\nhttps://dadosabertos.aneel.gov.br/dataset/bandeiras-tarifarias\n\n#bandeiraverde #contadeluz #energia #energiasolar #economia"
+    },
+    "rotulo_ia": false,
+    "voz": "Algenib (curioso_animado)",
+    "video": {
+      "modo": "github_release",
+      "asset_id": 882657916,
+      "nome": "20261214-221814-dezembro-de-2026-tem-bandeira-verde-ente.mp4"
+    },
+    "capa": null,
+    "ia_redator": "cloudflare/@cf/openai/gpt-oss-120b",
+    "ia_verificador": "cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "qc": {
+      "ok": true,
+      "problemas": [],
+      "info": {
+        "duracao_s": 35.1,
+        "lufs": -14.38,
+        "fala_confere": 0.91,
+        "cortes_rapidos": true
+      }
+    },
+    "equipe": {
+      "decisao": "APROVADO",
+      "resumo": "✅ 🔎 Checador de fatos: APROVAR (nota -, 0 obrigatório(s), 0 observação(ões))\n✅ ⚖️ Revisor jurídico e de políticas: APROVAR (nota 10, 0 obrigatório(s), 0 observação(ões))\n✅ ✍️ Revisor de qualidade: APROVAR (nota 8, 0 obrigatório(s), 0 observação(ões))\n✅ 🌐 Pesquisador (internet e padrão brasileiro): APROVAR (nota -, 0 obrigatório(s), 0 observação(ões)) · sem fontes na internet desta vez\n👔 Editor-chefe: APROVADO",
+      "rodadas": 2,
+      "alertas_dossie": []
+    },
+    "publicacoes": {}
   }
 ]

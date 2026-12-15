@@ -1,47 +1,5 @@
 [
   {
-    "tema": "Quanto custa o ferro na tarifa da Copel",
-    "chave": "calc:ferro:COPEL-DIS",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [🔎 Checador de fatos] “quase quatro reais”: o texto diz que o ferro de passar pode aumentar a conta em quase quatro reais, mas o cálculo apresentado é de R$ 3,95 por mês, antes de impostos. Correção: remover a afirmação ou reescrever para refletir o valor correto de R$ 3,95 por mês\n- [✍️ Revisor de qualidade] “Quanto gasta o ferro de passar por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 3%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-10-22T22:52:11.954733"
-  },
-  {
-    "tema": "Quanto custa o airfryer na tarifa da Neoenergia Cosern",
-    "chave": "calc:airfryer:COSERN",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta a air fryer por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 5%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-10-22T22:56:36.166834"
-  },
-  {
-    "tema": "Quanto custa o ar na tarifa da Energisa Mato Grosso",
-    "chave": "calc:ar:EMT",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 9%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-10-22T23:01:27.828092"
-  },
-  {
-    "tema": "Quanto custa o ferro na tarifa da Enel Rio",
-    "chave": "calc:ferro:ENEL RJ",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ferro de passar por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 8%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [🌐 Pesquisador (internet e padrão brasileiro)] “Enel Rio”: A Enel Distribuição Ceará é a empresa de distribuição de energia elétrica com atuação em todo o estado do Ceará, mas o texto cita Enel Rio, que não é mencionada nas evidéncias. (fonte: https://pt.wikipedia.org/wiki/Enel_Distribui%C3%A7%C3%A3o_Cear%C3%A1). Correção: Deve ser substituída por uma distribuidora de energia elétrica que atua no estado do Rio de Janeiro, como a Enel Distribuição Rio.",
-    "em": "2026-10-22T23:06:18.091820"
-  },
-  {
-    "tema": "Quanto custa o ferro na tarifa da Energisa Sergipe",
-    "chave": "calc:ferro:ESE",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ferro de passar por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 10%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-10-22T23:11:14.750660"
-  },
-  {
-    "tema": "Quanto custa o ar na tarifa da Cemig",
-    "chave": "calc:ar:CEMIG-D",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 9%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-10-23T22:19:03.406487"
-  },
-  {
     "tema": "Quanto custa o chuveiro na tarifa da EDP Espírito Santo",
     "chave": "calc:chuveiro:EDP ES",
     "decisao": "AJUSTAR",
@@ -1398,5 +1356,47 @@
     "decisao": "AJUSTAR",
     "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 7%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
     "em": "2026-12-13T22:31:14.840885"
+  },
+  {
+    "tema": "Bandeira de dezembro de 2026: Verde",
+    "chave": "bandeira:2026-12",
+    "decisao": "AJUSTAR",
+    "correcoes": "",
+    "em": "2026-12-14T22:10:43.274675"
+  },
+  {
+    "tema": "Quanto custa o ferro na tarifa da CEA Equatorial",
+    "chave": "calc:ferro:CEA",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ferro de passar por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 9%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
+    "em": "2026-12-14T22:14:54.273579"
+  },
+  {
+    "tema": "Bandeira de dezembro de 2026: Verde",
+    "chave": "bandeira:2026-12",
+    "decisao": "AJUSTAR",
+    "correcoes": "",
+    "em": "2026-12-14T22:18:13.052014"
+  },
+  {
+    "tema": "Quanto custa o ferro na tarifa da CEA Equatorial",
+    "chave": "calc:ferro:CEA",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ferro de passar por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 5%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [✍️ Revisor de qualidade] “-”: verificador indisponível ('NoneType' object is not iterable). Correção: tentar de novo mais tarde",
+    "em": "2026-12-14T22:26:49.511733"
+  },
+  {
+    "tema": "Quanto custa o ferro na tarifa da Neoenergia Pernambuco",
+    "chave": "calc:ferro:Neoenergia PE",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [🔎 Checador de fatos] “-”: verificador indisponível ('NoneType' object is not iterable). Correção: tentar de novo mais tarde\n- [✍️ Revisor de qualidade] “Quanto gasta o ferro de passar por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 16%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
+    "em": "2026-12-14T22:29:06.336084"
+  },
+  {
+    "tema": "Quanto custa o ar na tarifa da RGE",
+    "chave": "calc:ar:RGE",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 13%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [✍️ Revisor de qualidade] “-”: verificador indisponível ('NoneType' object is not iterable). Correção: tentar de novo mais tarde",
+    "em": "2026-12-14T22:32:25.467004"
   }
 ]
