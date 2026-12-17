@@ -1,54 +1,5 @@
 [
   {
-    "tema": "Quanto custa o ar na tarifa da Energisa Tocantins",
-    "chave": "calc:ar:ETO",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 7%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-10-23T22:48:30.905520"
-  },
-  {
-    "tema": "Quanto custa o chuveiro na tarifa da Equatorial Piauí",
-    "chave": "calc:chuveiro:EQUATORIAL PI",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o chuveiro elétrico por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 6%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [🌐 Pesquisador (internet e padrão brasileiro)] “Equatorial Piauí”: A distribuidora mencionada no texto é a Equatorial Piauí, mas a evidência [0] fala sobre a Equatorial Energia Alagoas. (fonte: https://pt.wikipedia.org/wiki/Equatorial_Energia_Alagoas). Correção: Substituir por uma distribuidora de energia elétrica que atue no estado onde o chuveiro elétrico é utilizado.",
-    "em": "2026-10-23T22:52:35.806395"
-  },
-  {
-    "tema": "Quanto custa o ferro na tarifa da Equatorial Pará",
-    "chave": "calc:ferro:EQUATORIAL PA",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ferro de passar por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 6%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [🌐 Pesquisador (internet e padrão brasileiro)] “Equatorial Pará”: A distribuidora de energia elétrica mencionada no texto é a Equatorial Pará, mas as evidìncias fornecidas só mencionam a Equatorial Energia Alagoas. (fonte: https://pt.wikipedia.org/wiki/Equatorial_Energia_Alagoas). Correção: Substituir por uma distribuidora de energia elétrica que atue no estado onde o texto será publicado.",
-    "em": "2026-10-23T22:55:48.325544"
-  },
-  {
-    "tema": "Quanto custa o ar na tarifa da Neoenergia Pernambuco",
-    "chave": "calc:ar:Neoenergia PE",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 6%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [🌐 Pesquisador (internet e padrão brasileiro)] “Neoenergia PE”: A empresa mencionada é a Neoenergia Coelba, que atua na Bahia, e não Neoenergia PE, que não é mencionada nas evidências. (fonte: https://pt.wikipedia.org/wiki/Neoenergia_Coelba). Correção: Neoenergia Coelba",
-    "em": "2026-10-23T22:58:33.315231"
-  },
-  {
-    "tema": "Quanto custa o ar na tarifa da Energisa Mato Grosso do Sul",
-    "chave": "calc:ar:EMS",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 5%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-10-24T22:20:03.582914"
-  },
-  {
-    "tema": "Quanto custa o ar na tarifa da Enel Ceará",
-    "chave": "calc:ar:ENEL CE",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 6%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-10-24T22:24:15.275886"
-  },
-  {
-    "tema": "Quanto custa o chuveiro na tarifa da Neoenergia Cosern",
-    "chave": "calc:chuveiro:COSERN",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o chuveiro elétrico por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 6%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [🌐 Pesquisador (internet e padrão brasileiro)] “Neoenergia Cosern (RN)”: A empresa mencionada no texto é a Neoenergia Cosern, que atua no Rio Grande do Norte, mas a evidencia [0] fala sobre a Neoenergia Coelba, que atua na Bahia. (fonte: https://pt.wikipedia.org/wiki/Neoenergia_Coelba). Correção: Neoenergia Coelba (BA)",
-    "em": "2026-10-24T22:28:44.027115"
-  },
-  {
     "tema": "A taxa mínima da conta de luz na Enel Ceará",
     "chave": "taxamin:ENEL CE",
     "decisao": "AJUSTAR",
@@ -1398,5 +1349,54 @@
     "decisao": "AJUSTAR",
     "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta a air fryer por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 4%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [✍️ Revisor de qualidade] “-”: verificador indisponível ('NoneType' object is not iterable). Correção: tentar de novo mais tarde",
     "em": "2026-12-15T22:31:48.479082"
+  },
+  {
+    "tema": "Quanto custa o chuveiro na tarifa da Equatorial Maranhão",
+    "chave": "calc:chuveiro:EQUATORIAL MA",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o chuveiro elétrico por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 11%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [✍️ Revisor de qualidade] “-”: verificador indisponível ('NoneType' object is not iterable). Correção: tentar de novo mais tarde",
+    "em": "2026-12-16T22:12:08.922939"
+  },
+  {
+    "tema": "Quanto custa o chuveiro na tarifa da Energisa Sergipe",
+    "chave": "calc:chuveiro:ESE",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o chuveiro elétrico por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 17%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [✍️ Revisor de qualidade] “-”: verificador indisponível ('NoneType' object is not iterable). Correção: tentar de novo mais tarde",
+    "em": "2026-12-16T22:15:34.094951"
+  },
+  {
+    "tema": "Quanto custa o ar na tarifa da CPFL Piratininga",
+    "chave": "calc:ar:CPFL-PIRATINING",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [🔎 Checador de fatos] “-”: verificador indisponível ('NoneType' object is not iterable). Correção: tentar de novo mais tarde\n- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 9%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [✍️ Revisor de qualidade] “-”: verificador indisponível ('NoneType' object is not iterable). Correção: tentar de novo mais tarde",
+    "em": "2026-12-16T22:18:51.583487"
+  },
+  {
+    "tema": "Quanto custa o chuveiro na tarifa da Celesc",
+    "chave": "calc:chuveiro:CELESC",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o chuveiro elétrico por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 12%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
+    "em": "2026-12-16T22:21:36.341452"
+  },
+  {
+    "tema": "Quanto custa o chuveiro na tarifa da RGE",
+    "chave": "calc:chuveiro:RGE",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o chuveiro elétrico por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 9%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [✍️ Revisor de qualidade] “-”: verificador indisponível ('NoneType' object is not iterable). Correção: tentar de novo mais tarde",
+    "em": "2026-12-16T22:23:39.180060"
+  },
+  {
+    "tema": "Quanto custa o chuveiro na tarifa da Enel São Paulo",
+    "chave": "calc:chuveiro:ELETROPAULO",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o chuveiro elétrico por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 11%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [✍️ Revisor de qualidade] “-”: verificador indisponível ('NoneType' object is not iterable). Correção: tentar de novo mais tarde",
+    "em": "2026-12-16T22:27:02.118022"
+  },
+  {
+    "tema": "Quanto custa o ferro na tarifa da Neoenergia Brasília",
+    "chave": "calc:ferro:Neoenergia Brasília",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ferro de passar por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 5%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [✍️ Revisor de qualidade] “-”: verificador indisponível ('NoneType' object is not iterable). Correção: tentar de novo mais tarde",
+    "em": "2026-12-16T22:30:26.136713"
   }
 ]
