@@ -4471,5 +4471,91 @@
       "alertas_dossie": []
     },
     "publicacoes": {}
+  },
+  {
+    "id": "20261217-220829-sua-conta-de-luz-pode-subir-16-entenda-a",
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-17T22:08:29.539807-03:00",
+    "formato": "short",
+    "horario_publicacao": "2026-12-18T07:30:00-03:00",
+    "categoria": "reajuste_tarifa",
+    "chave": "reajuste:ERO:2026-12-12",
+    "partes": [],
+    "titulo": "Sua conta de luz pode subir 16%: entenda a nova tarifa da Energisa",
+    "texto_falado": "Sua conta de luz pode subir 16% de uma hora para outra? A ANEEL homologou nova tarifa de R$ 0,886/kWh, antes 0,762/kWh. Fonte: ANEEL Para 150 kWh, a conta sobe de R$ 114,36 para R$ 132,86, diferença de R$ 18,50. Confira se sua tarifa é residencial convencional e verifique a fatura para confirmar valores. Preço é tarifa residencial convencional, sem impostos e sem bandeira; a sua pode variar. Fonte: ANEEL Sua tarifa mudou este mês? Salve este vídeo para consultar quando a conta chegar.",
+    "legenda": {
+      "social": "A nova tarifa da Energisa Rondônia subiu 16,2% em 12/12/2026.\nDe R$ 0,762 para R$ 0,886 por kWh, sem impostos nem bandeira.\nPara quem consome 150 kWh, a diferença é cerca de R$ 18,50 por mês.\nVerifique a sua fatura e confirme se sua tarifa é residencial convencional.\nFonte: ANEEL\n\n⚠️ Tarifa residencial convencional, sem impostos (ICMS, PIS/Cofins) e sem bandeira; a sua pode variar (tarifa social, Tarifa Branca). Fonte: ANEEL.\n\n#contadeluz #tarifa #Energisa #energia #economia #energiasolar",
+      "youtube": "A nova tarifa da Energisa Rondônia subiu 16,2% em 12/12/2026.\nDe R$ 0,762 para R$ 0,886 por kWh, sem impostos nem bandeira.\nPara quem consome 150 kWh, a diferença é cerca de R$ 18,50 por mês.\nVerifique a sua fatura e confirme se sua tarifa é residencial convencional.\nFonte: ANEEL\n\n⚠️ Tarifa residencial convencional, sem impostos (ICMS, PIS/Cofins) e sem bandeira; a sua pode variar (tarifa social, Tarifa Branca). Fonte: ANEEL.\n\nFontes:\nhttps://dadosabertos.aneel.gov.br/dataset/tarifas-distribuidoras-energia-eletrica\n\n#contadeluz #tarifa #Energisa #energia #economia #energiasolar"
+    },
+    "rotulo_ia": false,
+    "voz": "Fenrir (apresentador_firme)",
+    "video": {
+      "modo": "github_release",
+      "asset_id": 898711447,
+      "nome": "20261217-220829-sua-conta-de-luz-pode-subir-16-entenda-a.mp4"
+    },
+    "capa": null,
+    "ia_redator": "cloudflare/@cf/openai/gpt-oss-120b",
+    "ia_verificador": "cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "qc": {
+      "ok": true,
+      "problemas": [],
+      "info": {
+        "duracao_s": 47.8,
+        "lufs": -14.42,
+        "fala_confere": 0.86,
+        "cortes_rapidos": true
+      }
+    },
+    "equipe": {
+      "decisao": "APROVADO",
+      "resumo": "✅ 🔎 Checador de fatos: APROVAR (nota -, 0 obrigatório(s), 0 observação(ões))\n✅ ⚖️ Revisor jurídico e de políticas: APROVAR (nota 10, 0 obrigatório(s), 0 observação(ões))\n✅ ✍️ Revisor de qualidade: APROVAR (nota 8, 0 obrigatório(s), 0 observação(ões))\n✅ 🌐 Pesquisador (internet e padrão brasileiro): APROVAR (nota -, 0 obrigatório(s), 0 observação(ões)) · sem fontes na internet desta vez\n👔 Editor-chefe: APROVADO",
+      "rodadas": 1,
+      "alertas_dossie": []
+    },
+    "publicacoes": {}
+  },
+  {
+    "id": "20261217-221411-nova-aumento-de-7-3-na-sua-conta",
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-17T22:14:11.353499-03:00",
+    "formato": "short",
+    "horario_publicacao": "2026-12-18T11:30:00-03:00",
+    "categoria": "reajuste_tarifa",
+    "chave": "reajuste:EAC:2026-12-12",
+    "partes": [],
+    "titulo": "Nova: aumento de 7,3% na sua conta",
+    "texto_falado": "Notou que sua conta aumentou de repente? Veja o que mudou na tarifa. A ANEEL homologou tarifa residencial convencional, sem impostos (ICMS, PIS/Cofins) e sem bandeira, R$ 0,891/kWh. Antes era R$ 0,830 por kWh; agora R$ 0,891, alta de 7,3%. Para 150 kWh mensais, a tarifa sobe de R$ 124,45 para R$ 133,59, diferença de R$ 9,14. Cheque seu consumo, evite standby e lembre‑se: sua tarifa pode variar (social, branca). Sua tarifa já mudou? Salve este vídeo para consultar quando a conta chegar.",
+    "legenda": {
+      "social": "⚡ A ANEEL aprovou nova tarifa residencial da Energisa Acre: R$0,891/kWh, 7,3 % mais cara que antes (R$0,830/kWh). Para 150 kWh, a diferença chega a R$9,14 por mês. Lembre‑se que esse valor é tarifa residencial convencional, sem impostos (ICMS, PIS/Cofins) e sem bandeira; sua tarifa pode variar (social, branca). Monitorar consumo evita surpresas.\nFonte: ANEEL\n\n⚠️ Tarifa residencial convencional, sem impostos (ICMS, PIS/Cofins) e sem bandeira; a sua pode variar (tarifa social, Tarifa Branca). Fonte: ANEEL.\n\n#energia #tarifa #contadeluz #Energisa #economia #energiasolar",
+      "youtube": "⚡ A ANEEL aprovou nova tarifa residencial da Energisa Acre: R$0,891/kWh, 7,3 % mais cara que antes (R$0,830/kWh). Para 150 kWh, a diferença chega a R$9,14 por mês. Lembre‑se que esse valor é tarifa residencial convencional, sem impostos (ICMS, PIS/Cofins) e sem bandeira; sua tarifa pode variar (social, branca). Monitorar consumo evita surpresas.\nFonte: ANEEL\n\n⚠️ Tarifa residencial convencional, sem impostos (ICMS, PIS/Cofins) e sem bandeira; a sua pode variar (tarifa social, Tarifa Branca). Fonte: ANEEL.\n\nFontes:\nhttps://dadosabertos.aneel.gov.br/dataset/tarifas-distribuidoras-energia-eletrica\n\n#energia #tarifa #contadeluz #Energisa #economia #energiasolar"
+    },
+    "rotulo_ia": false,
+    "voz": "Algenib (apresentador_firme)",
+    "video": {
+      "modo": "github_release",
+      "asset_id": 898724383,
+      "nome": "20261217-221411-nova-aumento-de-7-3-na-sua-conta.mp4"
+    },
+    "capa": null,
+    "ia_redator": "cloudflare/@cf/openai/gpt-oss-120b",
+    "ia_verificador": "cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "qc": {
+      "ok": true,
+      "problemas": [],
+      "info": {
+        "duracao_s": 56.0,
+        "lufs": -14.28,
+        "fala_confere": 0.82,
+        "cortes_rapidos": true
+      }
+    },
+    "equipe": {
+      "decisao": "APROVADO",
+      "resumo": "✅ 🔎 Checador de fatos: APROVAR (nota -, 0 obrigatório(s), 0 observação(ões))\n✅ ⚖️ Revisor jurídico e de políticas: APROVAR (nota 10, 0 obrigatório(s), 0 observação(ões))\n✅ ✍️ Revisor de qualidade: APROVAR (nota 8, 0 obrigatório(s), 0 observação(ões))\n✅ 🌐 Pesquisador (internet e padrão brasileiro): APROVAR (nota -, 0 obrigatório(s), 0 observação(ões)) · 3 fonte(s) consultada(s)\n👔 Editor-chefe: APROVADO",
+      "rodadas": 1,
+      "alertas_dossie": []
+    },
+    "publicacoes": {}
   }
 ]
