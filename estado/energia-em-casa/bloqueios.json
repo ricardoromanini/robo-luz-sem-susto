@@ -1,68 +1,5 @@
 [
   {
-    "tema": "Quanto custa o ferro na tarifa da Energisa Acre",
-    "chave": "calc:ferro:EAC",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ferro de passar por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 7%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-10-24T23:04:04.382001"
-  },
-  {
-    "tema": "Quanto custa o ar na tarifa da CEA Equatorial",
-    "chave": "calc:ar:CEA",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 7%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-10-24T23:08:20.107864"
-  },
-  {
-    "tema": "Quanto custa o ar na tarifa da Enel Ceará",
-    "chave": "calc:ar:ENEL CE",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 3%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-10-25T22:12:28.080000"
-  },
-  {
-    "tema": "Quanto custa o airfryer na tarifa da Celesc",
-    "chave": "calc:airfryer:CELESC",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta a air fryer por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 5%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-10-25T22:16:28.242470"
-  },
-  {
-    "tema": "Quanto custa o ar na tarifa da Enel São Paulo",
-    "chave": "calc:ar:ELETROPAULO",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 9%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-10-25T22:20:00.149115"
-  },
-  {
-    "tema": "Quanto custa o airfryer na tarifa da Light",
-    "chave": "calc:airfryer:LIGHT SESA",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta a air fryer por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 5%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-10-25T22:24:26.579647"
-  },
-  {
-    "tema": "Quanto custa o airfryer na tarifa da Enel Rio",
-    "chave": "calc:airfryer:ENEL RJ",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [🔎 Checador de fatos] “A tarifa residencial convencional da Enel Distribuição Ceará é R$ 1,061 por kWh, segundo a ANEEL.”: A tarifa mencionada é da Enel Rio (RJ), não da Enel Distribuição Ceará.. Correção: A tarifa residencial convencional da Enel Rio (RJ) é R$ 1,061 por kWh, segundo a ANEEL.\n- [✍️ Revisor de qualidade] “Quanto gasta a air fryer por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 2%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-10-25T22:27:04.352047"
-  },
-  {
-    "tema": "Quanto custa o airfryer na tarifa da Energisa Tocantins",
-    "chave": "calc:airfryer:ETO",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta a air fryer por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 9%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-10-25T22:30:22.223322"
-  },
-  {
-    "tema": "Quanto custa o chuveiro na tarifa da Equatorial Maranhão",
-    "chave": "calc:chuveiro:EQUATORIAL MA",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o chuveiro elétrico por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 10%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [🌐 Pesquisador (internet e padrão brasileiro)] “Equatorial Maranhão”: A empresa mencionada no texto é a Equatorial Maranhão, mas a evidência [0] fala sobre a Equatorial Energia Alagoas. (fonte: https://pt.wikipedia.org/wiki/Equatorial_Energia_Alagoas). Correção: Substituir por uma empresa de energia elétrica que atue no estado onde o vídeo é destinado.",
-    "em": "2026-10-25T22:33:30.434512"
-  },
-  {
     "tema": "Quanto custa o chuveiro na tarifa da Cemig",
     "chave": "calc:chuveiro:CEMIG-D",
     "decisao": "AJUSTAR",
@@ -1398,5 +1335,68 @@
     "decisao": "AJUSTAR",
     "correcoes": "- [🔎 Checador de fatos] “-”: verificador indisponível ('NoneType' object is not iterable). Correção: tentar de novo mais tarde\n- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 7%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
     "em": "2026-12-17T22:32:45.770101"
+  },
+  {
+    "tema": "Quanto custa o ar na tarifa da Equatorial Goiás",
+    "chave": "calc:ar:EQUATORIAL GO",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 8%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
+    "em": "2026-12-18T22:12:03.827917"
+  },
+  {
+    "tema": "Quanto custa o airfryer na tarifa da Energisa Tocantins",
+    "chave": "calc:airfryer:ETO",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta a air fryer por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 7%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
+    "em": "2026-12-18T22:15:16.133807"
+  },
+  {
+    "tema": "Quanto custa o ferro na tarifa da RGE",
+    "chave": "calc:ferro:RGE",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ferro de passar por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 5%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [✍️ Revisor de qualidade] “-”: verificador indisponível ('NoneType' object is not iterable). Correção: tentar de novo mais tarde",
+    "em": "2026-12-18T22:18:37.725030"
+  },
+  {
+    "tema": "Quanto custa o ar na tarifa da Neoenergia Brasília",
+    "chave": "calc:ar:Neoenergia Brasília",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [🔎 Checador de fatos] “-”: verificador indisponível ('NoneType' object is not iterable). Correção: tentar de novo mais tarde\n- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 7%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [✍️ Revisor de qualidade] “-”: verificador indisponível ('NoneType' object is not iterable). Correção: tentar de novo mais tarde",
+    "em": "2026-12-18T22:22:13.828139"
+  },
+  {
+    "tema": "Quanto custa o ferro na tarifa da CPFL Paulista",
+    "chave": "calc:ferro:CPFL-PAULISTA",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ferro de passar por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 16%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [✍️ Revisor de qualidade] “-”: verificador indisponível ('NoneType' object is not iterable). Correção: tentar de novo mais tarde",
+    "em": "2026-12-18T22:25:51.087225"
+  },
+  {
+    "tema": "Quanto custa o ar na tarifa da Enel Rio",
+    "chave": "calc:ar:ENEL RJ",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [🔎 Checador de fatos] “-”: verificador indisponível ('NoneType' object is not iterable). Correção: tentar de novo mais tarde\n- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 7%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
+    "em": "2026-12-18T22:28:50.777686"
+  },
+  {
+    "tema": "Quanto custa o airfryer na tarifa da Enel Rio",
+    "chave": "calc:airfryer:ENEL RJ",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta a air fryer por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 3%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [✍️ Revisor de qualidade] “-”: verificador indisponível ('NoneType' object is not iterable). Correção: tentar de novo mais tarde",
+    "em": "2026-12-18T22:32:19.592748"
+  },
+  {
+    "tema": "Quanto custa o ferro na tarifa da Energisa Mato Grosso do Sul",
+    "chave": "calc:ferro:EMS",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [🔎 Checador de fatos] “-”: verificador indisponível ('NoneType' object is not iterable). Correção: tentar de novo mais tarde\n- [✍️ Revisor de qualidade] “Quanto gasta o ferro de passar por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 8%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [✍️ Revisor de qualidade] “-”: verificador indisponível ('NoneType' object is not iterable). Correção: tentar de novo mais tarde",
+    "em": "2026-12-18T22:36:41.305272"
+  },
+  {
+    "tema": "Quanto custa o airfryer na tarifa da Neoenergia Brasília",
+    "chave": "calc:airfryer:Neoenergia Brasília",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta a air fryer por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 8%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [✍️ Revisor de qualidade] “-”: verificador indisponível ('NoneType' object is not iterable). Correção: tentar de novo mais tarde",
+    "em": "2026-12-18T22:39:38.197417"
   }
 ]
