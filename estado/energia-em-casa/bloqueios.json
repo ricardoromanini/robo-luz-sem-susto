@@ -1,26 +1,5 @@
 [
   {
-    "tema": "Quanto custa o chuveiro na tarifa da Cemig",
-    "chave": "calc:chuveiro:CEMIG-D",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [🔎 Checador de fatos] “Um chuveiro de 5,5 kW”: A potência do chuveiro é dada em watts (W), não em quilowatts (kW). O texto deve ser ajustado para refletir a unidade correta.. Correção: Um chuveiro de 5.500 W\n- [✍️ Revisor de qualidade] “Quanto gasta o chuveiro elétrico por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 7%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-10-25T22:38:10.639637"
-  },
-  {
-    "tema": "Quanto custa o chuveiro na tarifa da Enel Rio",
-    "chave": "calc:chuveiro:ENEL RJ",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [🔎 Checador de fatos] “quase quarenta e quatro reais por mês”: o cálculo apresentado no texto é de R$ 43,77, que é menor que quarenta e quatro reais. Correção: use o valor correto de R$ 43,77\n- [✍️ Revisor de qualidade] “Quanto gasta o chuveiro elétrico por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 12%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [🌐 Pesquisador (internet e padrão brasileiro)] “Enel Rio”: A Enel Distribuição Ceará é a empresa de distribuição de energia elétrica com atuação em todo o estado do Ceará, mas o texto cita Enel Rio, que não é mencionada nas evidìncias. (fonte: https://pt.wikipedia.org/wiki/Enel_Distribui%C3%A7%C3%A3o_Cear%C3%A1). Correção: Substituir por Enel Distribuição Ceará ou outra empresa de distribuição de energia elétrica relevante para o contexto.",
-    "em": "2026-10-25T22:42:17.946923"
-  },
-  {
-    "tema": "Quanto custa o ar na tarifa da Neoenergia Pernambuco",
-    "chave": "calc:ar:Neoenergia PE",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [🔎 Checador de fatos] “Neoenergia Coelba”: Dossiê cita Neoenergia Pernambuco (PE), não Neoenergia Coelba. Correção: Substituir por Neoenergia Pernambuco (PE)\n- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 2%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-10-25T22:46:30.407900"
-  },
-  {
     "tema": "Quanto custa o ferro na tarifa da Neoenergia Coelba",
     "chave": "calc:ferro:COELBA",
     "decisao": "AJUSTAR",
@@ -1398,5 +1377,26 @@
     "decisao": "AJUSTAR",
     "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta a air fryer por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 8%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [✍️ Revisor de qualidade] “-”: verificador indisponível ('NoneType' object is not iterable). Correção: tentar de novo mais tarde",
     "em": "2026-12-18T22:39:38.197417"
+  },
+  {
+    "tema": "O que você precisa saber sobre a sua conta de luz esta semana: Quanto custa o ferro na tarifa da Copel; Raio na rede queima aparelho? O DPS é a peça que segura o surto; Troque o benjamim: o que olhar antes de ligar vários aparelhos na mesma tomada",
+    "chave": "longo:calc:ferro:COPEL-DIS+achado:dps-protetor-surto+achado:filtro-linha-no-lugar-do-benjamim",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [⚖️ Revisor jurídico e de políticas] “rouba”: acusação/termo ofensivo (risco de difamação). Correção: remova ou reescreva este trecho\n- [✍️ Revisor de qualidade] “465 palavras”: texto curto demais para o formato (465 palavras; mínimo 650). Correção: desenvolva mais: explique o dado, dê contexto e uma dica prática usando o dossiê\n- [✍️ Revisor de qualidade] “-”: verificador indisponível ('NoneType' object is not iterable). Correção: tentar de novo mais tarde",
+    "em": "2026-12-18T22:46:05.029749"
+  },
+  {
+    "tema": "O que você precisa saber sobre a sua conta de luz esta semana: Criança em casa: o protetor de tomada custa pouco e evita choque; Quanto custa o airfryer na tarifa da Copel; Quanto custa o ferro na tarifa da Energisa Tocantins",
+    "chave": "longo:achado:protetor-tomada+calc:airfryer:COPEL-DIS+calc:ferro:ETO",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “520 palavras”: texto curto demais para o formato (520 palavras; mínimo 650). Correção: desenvolva mais: explique o dado, dê contexto e uma dica prática usando o dossiê\n- [✍️ Revisor de qualidade] “-”: verificador indisponível ('NoneType' object is not iterable). Correção: tentar de novo mais tarde",
+    "em": "2026-12-18T22:51:16.411547"
+  },
+  {
+    "tema": "O que você precisa saber sobre a sua conta de luz esta semana: Quanto custa o ferro na tarifa da Amazonas Energia; Carregador de celular: por que ele precisa ter o selo da Anatel",
+    "chave": "longo:calc:ferro:Âmbar Amazonas+achado:carregador-homologado",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “412 palavras”: texto curto demais para o formato (412 palavras; mínimo 650). Correção: desenvolva mais: explique o dado, dê contexto e uma dica prática usando o dossiê\n- [✍️ Revisor de qualidade] “-”: verificador indisponível ('NoneType' object is not iterable). Correção: tentar de novo mais tarde",
+    "em": "2026-12-18T23:00:03.547089"
   }
 ]
