@@ -32,6 +32,11 @@ def _pesos(pagina: Pagina) -> dict[str, float]:
     return {k: base[k] * float(aprendido.get(k, 1.0)) for k in base}
 
 
+def _noticia_valida(p: dict) -> bool:
+    """Pauta marcada como notícia (urgente: true) passa na frente até a data "ate"."""
+    return bool(p.get("urgente")) and date.today().isoformat() <= str(p.get("ate") or "9999-12-31")
+
+
 def candidatas(pagina: Pagina) -> list[dict]:
     """Lista de pautas possíveis agora (cada uma já com o dossiê de fatos)."""
     usadas = _chaves_usadas(pagina)
@@ -67,7 +72,8 @@ def candidatas(pagina: Pagina) -> list[dict]:
         add({"tema": p["tema"], "categoria": p["categoria"], "chave": f"pauta:{p['id']}", "fatos": fatos,
              "busca_base": p.get("busca", ""),
              "ressalvas": [r for r in ress if r] + list(p.get("ressalvas") or []), "grafico": None,
-             "pesquisa": list(p.get("pesquisa") or [])})  # termos de busca do pesquisador (opcional)
+             "pesquisa": list(p.get("pesquisa") or []),  # termos de busca do pesquisador (opcional)
+             "prioridade": _noticia_valida(p)}, urgente=_noticia_valida(p))
 
     # --- achados (dica + produto da Shopee): o produto só é buscado quando a pauta for escolhida ---
     if pagina.cfg.get("afiliados", {}).get("ativo"):
@@ -93,7 +99,7 @@ def escolher(pagina: Pagina, n: int = 1, excluir: set[str] | None = None) -> lis
         return []
     pesos = _pesos(pagina)
     escolhidas: list[dict] = []
-    urgentes = [c for c in cands if c.get("urgente")]
+    urgentes = sorted((c for c in cands if c.get("urgente")), key=lambda c: not c.get("prioridade"))
     # no máximo 1 notícia por dia para não virar página só de reajuste
     if urgentes:
         escolhidas.append(urgentes[0])

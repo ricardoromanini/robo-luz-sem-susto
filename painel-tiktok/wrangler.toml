@@ -4,6 +4,10 @@ compatibility_date = "2026-09-01"
 account_id = "e5a474f214e0f1df6ff8f981149ce43f"
 workers_dev = true
 
+# Site público (gerar_site.py); o que não for arquivo do site cai no painel (src/index.js)
+[assets]
+directory = "./site"
+
 # Guarda as chaves de acesso do TikTok (renovadas sozinhas) e quais posts já foram publicados
 [[kv_namespaces]]
 binding = "KV"

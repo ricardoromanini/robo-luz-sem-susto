@@ -198,6 +198,13 @@ export default {
           redirect_uri: `${url.origin}/callback` });
         return Response.redirect(dest, 302);
       }
+      // canais da Fábrica em Curtos (modo rascunho): só leva à tela de autorização; o código volta na página de retorno do site
+      if (url.pathname === "/autorizar") {
+        if (!(await linkValido(env, "autorizar-" + q.canal, q.exp, q.sig))) return paginaSimples("Link expirado", "Peça um link novo ao robô.");
+        return Response.redirect("https://www.tiktok.com/v2/auth/authorize/?" + new URLSearchParams({
+          client_key: env.TIKTOK_CLIENT_KEY, scope: "user.info.basic,video.upload", response_type: "code", state: q.canal,
+          redirect_uri: env.SITE + "tiktok-callback.html", disable_auto_auth: "1" }), 302);
+      }
       if (url.pathname === "/callback") {
         if (!q.code || !(await env.KV.get("oauth:" + q.state))) return paginaSimples("Autorização não concluída", esc(q.error_description || q.error || "pedido inválido"));
         await env.KV.delete("oauth:" + q.state);

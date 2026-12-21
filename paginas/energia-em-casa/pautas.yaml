@@ -324,3 +324,67 @@
     - {texto: "Fio caído: não chegue perto nem toque. A eletricidade pode se espalhar pelo chão.", fonte: "Enel São Paulo, 2026", url: "https://www.enel.com.br/pt-saopaulo/midia/news/d2026-2/fios-caidos-apos-tempestades-como-agir-com-seguranca.html"}
     - {texto: "Nada de tocar, pisar ou pular o fio, nem de calçado ou com objeto improvisado. Afaste pessoas e animais e chame a distribuidora da sua cidade (o telefone está na conta de luz).", fonte: "Enel São Paulo, 2026", url: "https://www.enel.com.br/pt-saopaulo/midia/news/d2026-2/fios-caidos-apos-tempestades-como-agir-com-seguranca.html"}
   aviso_seguranca: false
+
+# ---------------------------------------------------------------- notícias da ANEEL de dezembro/2026
+# urgente: passa na frente das outras pautas até a data "ate". Fatos conferidos em 21/12/2026 nas notícias oficiais.
+- id: hora-certa-quem-entra
+  urgente: true
+  ate: "2027-01-31"
+  busca: "electricity meter house"
+  categoria: entenda_conta
+  tema: "Tarifa Hora Certa aprovada pela ANEEL: quem entra e quando começa"
+  fatos:
+    - {texto: "A diretoria da ANEEL aprovou em 11 de dezembro de 2026 a Tarifa Hora Certa, que moderniza a Tarifa Branca e tem preços diferentes conforme o horário de consumo.", fonte: "ANEEL, notícia de 11/12/2026", url: "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/entenda-o-que-muda-na-sua-conta-de-energia-com-a-aprovacao-da-tarifa-hora-certa"}
+    - {texto: "Nada muda agora na conta: pela regra geral, o enquadramento automático começa em abril de 2028 para quem consome em média 1.800 kWh ou mais por mês, em abril de 2029 para 1.000 kWh ou mais e em abril de 2031 para 500 kWh ou mais.", fonte: "ANEEL, notícia de 11/12/2026"}
+    - {texto: "Vale a média dos últimos 12 meses de faturamento, e não o consumo de um único mês.", fonte: "ANEEL, notícia de 11/12/2026"}
+    - {texto: "Cerca de 95% dos consumidores de baixa tensão estão fora do enquadramento automático pelo critério de consumo.", fonte: "ANEEL, notícia de 11/12/2026"}
+    - {texto: "Famílias com Tarifa Social ou Desconto Social ficam de fora da mudança, qualquer que seja o consumo.", fonte: "ANEEL, notícia de 11/12/2026"}
+    - {texto: "A instalação ou adaptação dos medidores será paga pelas distribuidoras.", fonte: "ANEEL, notícia de 11/12/2026"}
+  ressalvas: ["Quem tem energia solar segue regras específicas de enquadramento."]
+  aviso_seguranca: false
+
+- id: hora-certa-horarios
+  urgente: true
+  ate: "2027-01-31"
+  busca: "clock electricity evening home"
+  categoria: entenda_conta
+  tema: "Tarifa Hora Certa: em que horário a luz fica mais cara e quanto isso pesa numa casa de 600 kWh"
+  fatos:
+    - {texto: "A Tarifa Hora Certa, aprovada pela ANEEL em 11 de dezembro de 2026, terá três faixas nos dias úteis: ponta, a mais cara, com três horas seguidas, geralmente no início da noite; intermediária, normalmente uma hora antes e uma hora depois; e fora de ponta, a mais barata, no resto do dia.", fonte: "ANEEL, notícia de 11/12/2026", url: "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/entenda-o-que-muda-na-sua-conta-de-energia-com-a-aprovacao-da-tarifa-hora-certa"}
+    - {texto: "Aos sábados, domingos e feriados nacionais vale a tarifa mais barata nas 24 horas.", fonte: "ANEEL, notícia de 11/12/2026"}
+    - {texto: "No exemplo da ANEEL, uma casa sem energia solar que gasta 600 kWh por mês paga R$ 542 na tarifa convencional, R$ 490 na Hora Certa com 5% do consumo na ponta e R$ 591 com 20% do consumo na ponta.", fonte: "ANEEL, notícia de 11/12/2026 (tarifas da Cemig de 2026, sem tributos)"}
+    - {texto: "Os horários exatos e os valores vão variar de acordo com a distribuidora.", fonte: "ANEEL, notícia de 11/12/2026"}
+    - {texto: "A cobrança automática começa só em abril de 2028, primeiro para quem consome em média 1.800 kWh ou mais por mês.", fonte: "ANEEL, notícia de 11/12/2026"}
+  ressalvas: ["Exemplo da ANEEL com tarifas da Cemig de 2026, sem tributos; o efeito na sua conta pode ser diferente."]
+  aviso_seguranca: false
+
+- id: hora-certa-energia-solar
+  urgente: true
+  ate: "2027-01-31"
+  busca: "solar panels roof sunset"
+  categoria: solar
+  tema: "Tarifa Hora Certa para quem tem ou vai instalar energia solar"
+  fatos:
+    - {texto: "A ANEEL aprovou em 11 de dezembro de 2026 a Tarifa Hora Certa, com preço da energia conforme o horário, e ela também vale para quem tem geração própria.", fonte: "ANEEL, notícia de 11/12/2026", url: "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/como-fica-a-tarifa-hora-certa-para-quem-tem-geracao-propria"}
+    - {texto: "Quem já tem energia solar entra aos poucos, conforme a energia recebida da rede ou injetada nela: abril de 2028 a partir de 1.800 kWh por mês, abril de 2029 a partir de 1.000 kWh e abril de 2031 a partir de 500 kWh.", fonte: "ANEEL, notícia de 11/12/2026"}
+    - {texto: "Novos participantes da geração distribuída, pela regra que vale depois de 90 dias da publicação da norma, entram automaticamente na Hora Certa, qualquer que seja o consumo. A ANEEL cita o prazo de 5 de abril de 2027.", fonte: "ANEEL, notícia de 11/12/2026"}
+    - {texto: "Os benefícios e os percentuais de transição da Lei 14.300 foram preservados; o que muda é o cálculo da compensação entre horários diferentes.", fonte: "ANEEL, notícia de 11/12/2026"}
+    - {texto: "Na simulação da ANEEL para 2028, com cerca de 730 mil unidades com geração distribuída, 66% teriam aumento na conta, sem mudar hábitos.", fonte: "ANEEL, notícia de 11/12/2026"}
+    - {texto: "Usar a energia solar na hora em que ela é gerada ajuda a reduzir o impacto.", fonte: "ANEEL, notícia de 11/12/2026"}
+  ressalvas: ["O efeito na conta depende do consumo, dos horários e das regras de compensação de cada unidade."]
+  aviso_seguranca: false
+
+- id: solar-ampliacao-sem-autorizacao-2027
+  urgente: true
+  ate: "2027-06-30"
+  busca: "solar panels installation inverter"
+  categoria: solar
+  tema: "Aumentou a energia solar sem avisar a distribuidora? O prazo para regularizar vai até 30 de junho de 2027"
+  fatos:
+    - {texto: "A ANEEL aprovou em 8 de dezembro de 2026 novas regras contra a ampliação de sistemas de micro e minigeração sem autorização da distribuidora.", fonte: "ANEEL, notícia de 08/12/2026", url: "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-aprova-regras-para-combater-alteracoes-irregulares-em-micro-e-minigeracao-distribuida"}
+    - {texto: "Até 30 de junho de 2027, quem reconhecer a irregularidade, pedir a regularização e quitar os débitos da energia injetada de forma irregular pode manter os benefícios da regra de transição, a GD I, para a potência originalmente aprovada.", fonte: "ANEEL, notícia de 08/12/2026"}
+    - {texto: "A parte que foi acrescentada passa para as regras de GD II ou GD III.", fonte: "ANEEL, notícia de 08/12/2026"}
+    - {texto: "Depois desse prazo, a alteração irregular faz a instalação inteira perder os benefícios da GD I.", fonte: "ANEEL, notícia de 08/12/2026"}
+    - {texto: "A distribuidora pode vistoriar e limitar ou bloquear a injeção de energia quando houver alteração irregular.", fonte: "ANEEL, notícia de 08/12/2026"}
+    - {texto: "Trocar equipamento sem aumentar a potência nem a energia gerada não exige novo orçamento de conexão, mas é preciso avisar a distribuidora antes.", fonte: "ANEEL, notícia de 08/12/2026"}
+  aviso_seguranca: false
