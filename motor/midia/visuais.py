@@ -561,6 +561,11 @@ def cena(pagina: Pagina, c: dict, pauta: dict, formato: str, usadas: set[str], r
         else:
             midia = buscar_midia(pagina, consultas, formato, usadas, ilustr, fala=c.get("fala", ""),
                                  com_mascote=com_mascote)
+        if not midia and not variacao and mascote is not None:
+            # o fiscal reprovou tudo: tenta a cena com o mascote e, em último caso, o próprio mascote (nunca tela vazia)
+            if not com_mascote and cfg_m.get("nas_cenas"):
+                midia = buscar_midia(pagina, consultas, formato, usadas, ilustr, fala=c.get("fala", ""), com_mascote=True)
+            midia = midia or {"tipo": "ilustracao", "imagem": mascote, "credito": ""}
         layout = "cartao"
         if midia:
             credito = midia.get("credito", "")
@@ -576,7 +581,7 @@ def cena(pagina: Pagina, c: dict, pauta: dict, formato: str, usadas: set[str], r
         else:
             fundo, com_midia, zoom = {"tipo": "imagem", "imagem": cartao(pagina, w, h, indice)}, False, True
         camada = _camada(pagina, w, h, c, com_midia, rodape, indice, total, e_grafico, layout=layout)
-        return {"fundo": fundo, "camada": camada, "credito": credito, "zoom": zoom}
+        return {"fundo": fundo, "camada": camada, "credito": credito, "zoom": zoom, "vazia": not com_midia}
     camada = _camada(pagina, w, h, c, com_midia, rodape, indice, total, e_grafico)
     return {"fundo": fundo, "camada": camada, "credito": credito, "zoom": zoom}
 

@@ -354,7 +354,7 @@
       tela: Preço muda com o horário
       visual: foto
       busca_imagem: wall clock evening home
-      ilustracao: a round wall clock without numerals beside a glowing lamp in a Brazilian kitchen
+      ilustracao: a glowing table lamp beside a window at nightfall in a Brazilian living room
     - fala: Mas a entrada automática só começa em abril de 2028… para quem gasta, em média, 1.800 quilowatts-hora ou mais por mês.
       tela: 'Abril de 2028: 1.800 kWh'
       visual: numero
@@ -492,7 +492,7 @@
       tela: Use enquanto o sol gera
       visual: foto
       busca_imagem: washing machine daylight
-      ilustracao: a washing machine running on a sunny day in a Brazilian laundry area
+      ilustracao: colorful clothes drying on a line in a sunny Brazilian backyard, solar panels on the house roof behind
     - fala: Você já tem painel ou vai instalar? Siga a página para entender sua conta de luz todo mês.
       tela: Já tem painel solar?
       visual: texto
@@ -546,10 +546,10 @@
       busca_imagem: solar panel inspection
       ilustracao: a technician with helmet inspecting solar panels on a roof
     - fala: A parte acrescentada entra nas regras novas. E, depois do prazo, a instalação irregular inteira perde os benefícios da GD I.
-      tela: Depois do prazo, perde tudo
+      tela: Depois do prazo, perde a GD I
       visual: foto
       busca_imagem: solar inverter wall
-      ilustracao: a solar inverter mounted on a clean garage wall
+      ilustracao: a worried homeowner looking up at solar panels on the roof of a Brazilian house
     - fala: Vai só trocar um equipamento, sem aumentar a potência? Avise a distribuidora antes também.
       tela: Trocou? Avise antes
       visual: foto

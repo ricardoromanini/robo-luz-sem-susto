@@ -196,7 +196,7 @@ def produzir_midia(pagina: Pagina, pauta: dict, rot: dict, formato: str, pasta, 
                 and duracoes[i] > troca_s + 0.8):
             cm2 = visuais.cena(pagina, c, pauta, fmt_video, usadas, rodape=rot.get("rodape", ""), indice=i,
                                total=len(rot["cenas"]), variacao=True)
-            if cm2["fundo"]["tipo"] == "imagem" and cm2["camada"] is not None:
+            if cm2["fundo"]["tipo"] == "imagem" and cm2["camada"] is not None and not cm2.get("vazia"):
                 extra_b = pasta / f"cena_{i:02d}_fundo_b.jpg"
                 cm2["fundo"]["imagem"].save(extra_b, quality=92)
                 cenas[-1]["extras"] = [extra_b]
