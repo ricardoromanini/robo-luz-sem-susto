@@ -1560,5 +1560,35 @@
         "url": "rascunho no app TikTok"
       }
     }
+  },
+  {
+    "id": "20261221-223629-aumentou-a-energia-solar-sem-avisar-o-pr",
+    "chave": "pauta:solar-ampliacao-sem-autorizacao-2027",
+    "categoria": "solar",
+    "titulo": "Aumentou a energia solar sem avisar? O prazo vai até 30/06/2027",
+    "texto_falado": "Colocou mais painéis solares e não avisou a distribuidora? Você tem prazo para regularizar. A ANEEL aprovou novas regras em 8 de dezembro de 2026. O prazo vai até 30 de junho de 2027. Quem regularizar e quitar os débitos pode manter os benefícios antigos… mas só na potência original. A parte acrescentada entra nas regras novas. E, depois do prazo, a instalação irregular inteira perde os benefícios da GD I. Vai só trocar um equipamento, sem aumentar a potência? Avise a distribuidora antes também. Seu sistema mudou desde a instalação? Siga a página para entender sua conta de luz todo mês.",
+    "formato": "short",
+    "horario": "20:30",
+    "publicado_em": "2026-12-22T20:46:44.203552-03:00",
+    "publicacoes": {
+      "youtube": {
+        "id": "ksVuidjm0_U",
+        "url": "https://youtu.be/ksVuidjm0_U",
+        "privado": false
+      },
+      "instagram": {
+        "id": "17893898583479935",
+        "url": "https://www.instagram.com/reel/DhRQ6LROXWn/"
+      },
+      "tiktok": {
+        "id": "v_inbox_file~v2.7722278625005357076",
+        "modo": "rascunho",
+        "url": "rascunho no app TikTok"
+      },
+      "facebook": {
+        "id": "1760992552114142",
+        "url": "https://www.facebook.com/reel/1760992552114142"
+      }
+    }
   }
 ]

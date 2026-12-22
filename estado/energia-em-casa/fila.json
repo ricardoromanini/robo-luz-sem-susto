@@ -4932,7 +4932,7 @@
   },
   {
     "id": "20261221-223629-aumentou-a-energia-solar-sem-avisar-o-pr",
-    "status": "aprovado",
+    "status": "publicado",
     "criado_em": "2026-12-21T22:36:29.325746-03:00",
     "formato": "short",
     "horario_publicacao": "2026-12-22T20:30:00-03:00",
@@ -4971,7 +4971,28 @@
       "rodadas": 1,
       "alertas_dossie": []
     },
-    "publicacoes": {},
-    "aprovado_por": "dono"
+    "publicacoes": {
+      "youtube": {
+        "id": "ksVuidjm0_U",
+        "url": "https://youtu.be/ksVuidjm0_U",
+        "privado": false
+      },
+      "instagram": {
+        "id": "17893898583479935",
+        "url": "https://www.instagram.com/reel/DhRQ6LROXWn/"
+      },
+      "tiktok": {
+        "id": "v_inbox_file~v2.7722278625005357076",
+        "modo": "rascunho",
+        "url": "rascunho no app TikTok"
+      },
+      "facebook": {
+        "id": "1760992552114142",
+        "url": "https://www.facebook.com/reel/1760992552114142"
+      }
+    },
+    "aprovado_por": "dono",
+    "tentativas": 0,
+    "publicado_em": "2026-12-22T20:46:44.197181-03:00"
   }
 ]
