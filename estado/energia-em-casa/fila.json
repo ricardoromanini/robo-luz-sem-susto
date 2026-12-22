@@ -4649,7 +4649,7 @@
   },
   {
     "id": "20261221-213452-tarifa-hora-certa-sua-conta-de-luz-vai-m",
-    "status": "aprovado",
+    "status": "publicado",
     "criado_em": "2026-12-21T21:34:52.320569-03:00",
     "formato": "short",
     "horario_publicacao": "2026-12-22T11:30:00-03:00",
@@ -4701,11 +4701,16 @@
       "facebook": {
         "id": "1495374919240534",
         "url": "https://www.facebook.com/reel/1495374919240534"
+      },
+      "tiktok": {
+        "id": "v_inbox_file~v2.7722246952851605525",
+        "modo": "rascunho",
+        "url": "rascunho no app TikTok"
       }
     },
     "aprovado_por": "dono",
     "tentativas": 0,
-    "publicado_em": null
+    "publicado_em": "2026-12-22T18:49:48.093656-03:00"
   },
   {
     "id": "20261221-214117-tarifa-hora-certa-em-que-horario-a-luz-f",

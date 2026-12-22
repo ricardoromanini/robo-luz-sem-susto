@@ -1470,5 +1470,35 @@
       "views_total": 22,
       "coletado_em": "2026-12-21T08:15:19.530155"
     }
+  },
+  {
+    "id": "20261221-213452-tarifa-hora-certa-sua-conta-de-luz-vai-m",
+    "chave": "pauta:hora-certa-quem-entra",
+    "categoria": "entenda_conta",
+    "titulo": "Tarifa Hora Certa: sua conta de luz vai mudar agora?",
+    "texto_falado": "A conta de luz vai mudar agora, com a nova Tarifa Hora Certa? Não! A ANEEL aprovou a regra em 11 de dezembro de 2026. O preço passa a variar conforme o horário. Mas a entrada automática só começa em abril de 2028… para quem gasta, em média, 1.800 quilowatts-hora ou mais por mês. Em 2029, o limite cai para 1.000. Em 2031, para 500. Vale a média dos últimos 12 meses. E quem tem Tarifa Social fica de fora. Quanto a sua casa gasta por mês? Siga a página para entender sua conta de luz todo mês.",
+    "formato": "short",
+    "horario": "11:30",
+    "publicado_em": "2026-12-22T18:49:48.101872-03:00",
+    "publicacoes": {
+      "youtube": {
+        "id": "gD3AnFFHAZY",
+        "url": "https://youtu.be/gD3AnFFHAZY",
+        "privado": false
+      },
+      "instagram": {
+        "id": "18044334908890433",
+        "url": "https://www.instagram.com/reel/DhQTIjjiomn/"
+      },
+      "facebook": {
+        "id": "1495374919240534",
+        "url": "https://www.facebook.com/reel/1495374919240534"
+      },
+      "tiktok": {
+        "id": "v_inbox_file~v2.7722246952851605525",
+        "modo": "rascunho",
+        "url": "rascunho no app TikTok"
+      }
+    }
   }
 ]
