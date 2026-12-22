@@ -73,6 +73,7 @@ def candidatas(pagina: Pagina) -> list[dict]:
              "busca_base": p.get("busca", ""),
              "ressalvas": [r for r in ress if r] + list(p.get("ressalvas") or []), "grafico": None,
              "pesquisa": list(p.get("pesquisa") or []),  # termos de busca do pesquisador (opcional)
+             "roteiro": p.get("roteiro"),  # roteiro pronto (opcional): a IA não reescreve, a equipe confere igual
              "prioridade": _noticia_valida(p)}, urgente=_noticia_valida(p))
 
     # --- achados (dica + produto da Shopee): o produto só é buscado quando a pauta for escolhida ---

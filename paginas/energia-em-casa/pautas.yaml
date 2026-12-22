@@ -342,6 +342,51 @@
     - {texto: "A instalação ou adaptação dos medidores será paga pelas distribuidoras.", fonte: "ANEEL, notícia de 11/12/2026"}
   ressalvas: ["Quem tem energia solar segue regras específicas de enquadramento."]
   aviso_seguranca: false
+  roteiro:
+    titulo: 'Tarifa Hora Certa: sua conta de luz vai mudar agora?'
+    cenas:
+    - fala: A conta de luz vai mudar agora, com a nova Tarifa Hora Certa? Não!
+      tela: ''
+      visual: foto
+      busca_imagem: electricity meter house
+      ilustracao: a Brazilian family looking curious in their cozy living room at night with a lamp on
+    - fala: A ANEEL aprovou a regra em 11 de dezembro de 2026. O preço passa a variar conforme o horário.
+      tela: Preço muda com o horário
+      visual: foto
+      busca_imagem: wall clock evening home
+      ilustracao: a round wall clock without numerals beside a glowing lamp in a Brazilian kitchen
+    - fala: Mas a entrada automática só começa em abril de 2028… para quem gasta, em média, 1.800 quilowatts-hora ou mais por mês.
+      tela: 'Abril de 2028: 1.800 kWh'
+      visual: numero
+      busca_imagem: electric meter
+      ilustracao: a large Brazilian house with many lights on at dusk
+    - fala: Em 2029, o limite cai para 1.000. Em 2031, para 500.
+      tela: '2029: 1.000 | 2031: 500'
+      visual: numero
+      busca_imagem: house lights evening
+      ilustracao: a Brazilian street with houses lit up at dusk
+    - fala: Vale a média dos últimos 12 meses. E quem tem Tarifa Social fica de fora.
+      tela: Tarifa Social fica de fora
+      visual: foto
+      busca_imagem: modest home family
+      ilustracao: a simple cozy Brazilian home with a family having dinner
+    - fala: Quanto a sua casa gasta por mês? Siga a página para entender sua conta de luz todo mês.
+      tela: Quanto você gasta?
+      visual: texto
+      busca_imagem: light bulb home
+      ilustracao: a friendly glowing light bulb on a wooden table in a Brazilian home
+    legenda: 'Calma: nada muda agora na sua conta com a Tarifa Hora Certa.
+  
+      Pela regra geral, a entrada automática começa em abril de 2028 (média de 1.800 kWh ou mais por mês), passa para 1.000 kWh em abril de 2029 e 500 kWh em abril de 2031.
+  
+      Segundo a ANEEL, cerca de 95% dos consumidores de baixa tensão estão fora do enquadramento automático pelo critério de consumo.
+  
+      Fonte: ANEEL, notícia de 11/12/2026.'
+    hashtags:
+    - '#tarifahoracerta'
+    - '#contadeluz'
+    - '#ANEEL'
+    - '#energia'
 
 - id: hora-certa-horarios
   urgente: true
@@ -357,6 +402,53 @@
     - {texto: "A cobrança automática começa só em abril de 2028, primeiro para quem consome em média 1.800 kWh ou mais por mês.", fonte: "ANEEL, notícia de 11/12/2026"}
   ressalvas: ["Exemplo da ANEEL com tarifas da Cemig de 2026, sem tributos; o efeito na sua conta pode ser diferente."]
   aviso_seguranca: false
+  roteiro:
+    titulo: 'Tarifa Hora Certa: em que horário a luz fica mais cara?'
+    cenas:
+    - fala: Usar energia à noite vai custar mais caro? Na Tarifa Hora Certa, pode custar, sim.
+      tela: ''
+      visual: foto
+      busca_imagem: evening kitchen appliances
+      ilustracao: a Brazilian kitchen at early evening with the lights and oven on
+    - fala: Nos dias úteis, a regra da ANEEL tem três preços. O mais caro dura três horas, geralmente no início da noite.
+      tela: 'Mais caro: início da noite'
+      visual: foto
+      busca_imagem: sunset city houses
+      ilustracao: Brazilian neighborhood at nightfall with house lights turning on
+    - fala: Sábado, domingo e feriado nacional? Tarifa mais barata o dia inteiro.
+      tela: 'Fim de semana: mais barata'
+      visual: foto
+      busca_imagem: family weekend home laundry
+      ilustracao: a washing machine running in a sunny Brazilian laundry area
+    - fala: No exemplo da ANEEL, uma casa que gasta 600 quilowatts-hora paga hoje R$ 542.
+      tela: '600 kWh: R$ 542'
+      visual: numero
+      busca_imagem: electric meter
+      ilustracao: a medium-size Brazilian house at dusk with warm lights
+    - fala: Com 5% do consumo no horário caro, cai para R$ 490. Com 20%… sobe para R$ 591.
+      tela: R$ 490 ou R$ 591
+      visual: numero
+      busca_imagem: electric shower
+      ilustracao: an electric shower running with steam in a Brazilian bathroom
+    - fala: A cobrança automática só começa em 2028. Siga a página para entender sua conta de luz todo mês.
+      tela: Começa em abril de 2028
+      visual: texto
+      busca_imagem: calendar home
+      ilustracao: a cozy Brazilian living room with a glowing lamp at night
+    legenda: 'Na Tarifa Hora Certa, o horário em que você usa a energia passa a contar.
+  
+      Dias úteis: ponta (três horas seguidas, a mais cara), intermediária e fora de ponta (a mais barata). Fins de semana e feriados nacionais: a mais barata nas 24 horas.
+  
+      A cobrança automática começa em abril de 2028, primeiro para quem consome em média 1.800 kWh ou mais por mês.
+  
+      Os horários exatos e os valores variam de acordo com a distribuidora.
+  
+      Fonte: ANEEL, notícia de 11/12/2026.'
+    hashtags:
+    - '#tarifahoracerta'
+    - '#contadeluz'
+    - '#ANEEL'
+    - '#energia'
 
 - id: hora-certa-energia-solar
   urgente: true
@@ -373,6 +465,53 @@
     - {texto: "Usar a energia solar na hora em que ela é gerada ajuda a reduzir o impacto.", fonte: "ANEEL, notícia de 11/12/2026"}
   ressalvas: ["O efeito na conta depende do consumo, dos horários e das regras de compensação de cada unidade."]
   aviso_seguranca: false
+  roteiro:
+    titulo: 'Tarifa Hora Certa: o que muda para quem tem energia solar'
+    cenas:
+    - fala: Tem energia solar em casa? A Tarifa Hora Certa também vale para você.
+      tela: ''
+      visual: foto
+      busca_imagem: solar panels roof
+      ilustracao: solar panels on the roof of a Brazilian house on a sunny day
+    - fala: Segundo a ANEEL, quem já tem painéis entra aos poucos, conforme a energia que recebe da rede ou injeta nela.
+      tela: 'Quem já tem: aos poucos'
+      visual: foto
+      busca_imagem: solar house roof
+      ilustracao: a Brazilian house with solar panels connected to a street power line
+    - fala: Em abril de 2028, a partir de 1.800 quilowatts-hora por mês. Em 2029, 1.000. Em 2031, 500.
+      tela: '2028: 1.800 | 2029: 1.000 | 2031: 500'
+      visual: numero
+      busca_imagem: solar panels sunset
+      ilustracao: rows of Brazilian houses with solar panels at sunset
+    - fala: Já os novos participantes, pela regra aprovada, entram direto, com qualquer consumo. A ANEEL cita 5 de abril de 2027.
+      tela: 'Novos: 5 de abril de 2027'
+      visual: numero
+      busca_imagem: solar panel installation
+      ilustracao: a professional installer with helmet placing solar panels on a roof
+    - fala: 'A dica da ANEEL: use a energia na hora em que o sol está gerando.'
+      tela: Use enquanto o sol gera
+      visual: foto
+      busca_imagem: washing machine daylight
+      ilustracao: a washing machine running on a sunny day in a Brazilian laundry area
+    - fala: Você já tem painel ou vai instalar? Siga a página para entender sua conta de luz todo mês.
+      tela: Já tem painel solar?
+      visual: texto
+      busca_imagem: solar roof family
+      ilustracao: a happy Brazilian family in front of a house with solar panels
+    legenda: 'A Tarifa Hora Certa, aprovada pela ANEEL em 11/12/2026, também vale para quem gera a própria energia.
+  
+      Quem já tem entra por etapas: abril de 2028 (a partir de 1.800 kWh por mês), abril de 2029 (1.000 kWh) e abril de 2031 (500 kWh). Conta a energia recebida da rede ou injetada nela.
+  
+      Os benefícios e os percentuais de transição da Lei 14.300 foram preservados; muda o cálculo da compensação entre horários diferentes.
+  
+      Na simulação da ANEEL para 2028, 66% das unidades com geração distribuída teriam aumento na conta, sem mudar hábitos.
+  
+      Fonte: ANEEL, notícia de 11/12/2026.'
+    hashtags:
+    - '#energiasolar'
+    - '#tarifahoracerta'
+    - '#contadeluz'
+    - '#ANEEL'
 
 - id: solar-ampliacao-sem-autorizacao-2027
   urgente: true
@@ -388,3 +527,48 @@
     - {texto: "A distribuidora pode vistoriar e limitar ou bloquear a injeção de energia quando houver alteração irregular.", fonte: "ANEEL, notícia de 08/12/2026"}
     - {texto: "Trocar equipamento sem aumentar a potência nem a energia gerada não exige novo orçamento de conexão, mas é preciso avisar a distribuidora antes.", fonte: "ANEEL, notícia de 08/12/2026"}
   aviso_seguranca: false
+  roteiro:
+    titulo: Aumentou a energia solar sem avisar? O prazo vai até 30/06/2027
+    cenas:
+    - fala: Colocou mais painéis solares e não avisou a distribuidora? Você tem prazo para regularizar.
+      tela: ''
+      visual: foto
+      busca_imagem: solar panels roof
+      ilustracao: a Brazilian house roof with many solar panels on a sunny day
+    - fala: A ANEEL aprovou novas regras em 8 de dezembro de 2026. O prazo vai até 30 de junho de 2027.
+      tela: Até 30 de junho de 2027
+      visual: numero
+      busca_imagem: solar panels house
+      ilustracao: a homeowner looking up at solar panels on the roof
+    - fala: Quem regularizar e quitar os débitos pode manter os benefícios antigos… mas só na potência original.
+      tela: Só na potência original
+      visual: foto
+      busca_imagem: solar panel inspection
+      ilustracao: a technician with helmet inspecting solar panels on a roof
+    - fala: A parte acrescentada entra nas regras novas. E, depois do prazo, a instalação irregular inteira perde os benefícios da GD I.
+      tela: Depois do prazo, perde tudo
+      visual: foto
+      busca_imagem: solar inverter wall
+      ilustracao: a solar inverter mounted on a clean garage wall
+    - fala: Vai só trocar um equipamento, sem aumentar a potência? Avise a distribuidora antes também.
+      tela: Trocou? Avise antes
+      visual: foto
+      busca_imagem: electrician solar
+      ilustracao: a professional electrician replacing a solar inverter on a wall
+    - fala: Seu sistema mudou desde a instalação? Siga a página para entender sua conta de luz todo mês.
+      tela: Seu sistema mudou?
+      visual: texto
+      busca_imagem: solar home
+      ilustracao: a Brazilian house with solar panels at golden hour
+    legenda: 'Aumentou a potência da energia solar sem autorização da distribuidora? Dá para regularizar até 30 de junho de 2027.
+  
+      É preciso reconhecer a irregularidade, pedir a regularização e quitar os débitos da energia injetada de forma irregular. Assim, a potência originalmente aprovada pode manter os benefícios da GD I; a parte acrescentada passa para as regras de GD II ou GD III.
+  
+      Depois do prazo, a alteração irregular faz a instalação inteira perder os benefícios da GD I, e a distribuidora pode limitar ou bloquear a injeção de energia.
+  
+      Fonte: ANEEL, notícia de 08/12/2026.'
+    hashtags:
+    - '#energiasolar'
+    - '#ANEEL'
+    - '#contadeluz'
+    - '#energia'

@@ -5,6 +5,7 @@ verificação (motor/equipe), com outro modelo de IA.
 """
 from __future__ import annotations
 
+import copy
 import json
 from datetime import date
 
@@ -152,7 +153,8 @@ def escrever(pagina: Pagina, pauta: dict, formato: str = "short", observacoes: s
         cta=cta or escolher_cta(pagina, len(titulos_recentes or []), pauta.get("categoria", "")),
         serie=serie_da_pauta(pagina, pauta),
     )
-    rot = normalizar(llm.perguntar("redator", sistema, usuario), pagina)
+    # roteiro pronto na pauta: usado como está (assunto delicado, em que resumir muda o sentido)
+    rot = normalizar(copy.deepcopy(pauta["roteiro"]) if pauta.get("roteiro") else llm.perguntar("redator", sistema, usuario), pagina)
     if formato == "short" and rot["cenas"]:
         rot["cenas"][0]["tela"] = serie_da_pauta(pagina, pauta)  # marca da série sempre na 1ª cena
         rot["titulo"] = titulo_nacional(rot["titulo"], pauta)

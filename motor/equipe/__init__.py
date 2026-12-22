@@ -47,7 +47,7 @@ def _ia(membro: str, arquivo_regra: str, conteudo: str) -> dict:
         r["veredito"] = str(r.get("veredito", "AJUSTAR")).upper().strip()
         if r["veredito"] not in ("APROVAR", "AJUSTAR", "BLOQUEAR"):
             r["veredito"] = "AJUSTAR"
-        r["problemas"] = [p for p in r.get("problemas", []) if isinstance(p, dict)]
+        r["problemas"] = [p for p in (r.get("problemas") or []) if isinstance(p, dict)]
         return r
     except Exception as e:  # noqa: BLE001
         # Sem verificador disponível = NÃO aprova (segurança em primeiro lugar)
@@ -84,7 +84,7 @@ def avaliar(pauta: dict, rot: dict, historico: list[dict], texto_publico: str, t
         "qualidade": {"ia": ia_qual, "fixos": fixos_qual},
         "pesquisa": {"ia": pesquisador(pauta, texto_publico), "fixos": []},
     }
-    return editor_chefe(membros, ultima_rodada)
+    return editor_chefe(membros, ultima_rodada, pronto=bool(pauta.get("roteiro")))
 
 
 def pesquisador(pauta: dict, texto_publico: str) -> dict:
@@ -140,7 +140,7 @@ def _relevantes(chave: str, ia: dict) -> list[dict]:
     return probs  # pesquisa: já vem filtrada (só contradição com fonte citada, norma errada ou fora do padrão brasileiro)
 
 
-def editor_chefe(membros: dict, ultima_rodada: bool = False) -> dict:
+def editor_chefe(membros: dict, ultima_rodada: bool = False, pronto: bool = False) -> dict:
     """Consolida os pareceres.
 
     - Fatos e jurídico: qualquer problema relevante (sem fonte / distorcido / falso; gravidade média ou alta) → AJUSTAR;
@@ -148,6 +148,8 @@ def editor_chefe(membros: dict, ultima_rodada: bool = False) -> dict:
     - Qualidade: só obriga reescrita com nota < 7 ou regra fixa (tamanho/originalidade); na última rodada,
       nota ≥ 6 é aceita (gosto não barra publicação; fato e lei barram).
     - Verificador indisponível = nunca aprova.
+    - Roteiro pronto (escrito e conferido à mão na pauta): estilo e pesquisa viram observação; fatos, jurídico e
+      regras fixas continuam obrigatórios.
     """
     decisao = "APROVADO"
     correcoes: list[str] = []
@@ -164,6 +166,10 @@ def editor_chefe(membros: dict, ultima_rodada: bool = False) -> dict:
                 v = "APROVAR"
             if ultima_rodada and not fixos and _nota(ia) >= 6:
                 v = "APROVAR"
+            if pronto and not fixos and not ia.get("indisponivel"):
+                v = "APROVAR"
+        elif chave == "pesquisa" and pronto:
+            relevantes, v = [], "APROVAR"
         elif v != "BLOQUEAR":
             v = "AJUSTAR" if (fixos or relevantes or ia.get("indisponivel")) else "APROVAR"
         m["veredito_final"] = v
