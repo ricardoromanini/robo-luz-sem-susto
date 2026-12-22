@@ -4560,7 +4560,7 @@
   },
   {
     "id": "20261221-204331-tarifa-hora-certa-o-que-muda-para-quem-t",
-    "status": "aguardando_aprovacao",
+    "status": "descartado",
     "criado_em": "2026-12-21T20:43:31.867011-03:00",
     "formato": "short",
     "horario_publicacao": "2026-12-22T07:30:00-03:00",
@@ -4601,7 +4601,7 @@
     },
     "publicacoes": {},
     "aprovado_por": "dono",
-    "motivo": "aprovado antes do aviso de erro no texto; esperando nova decisão do dono"
+    "motivo": "versao antiga com erro no texto; substituida pela 20261221-223139"
   },
   {
     "id": "20261221-210752-regularize-seu-aumento-de-energia-solar-",
@@ -4825,7 +4825,7 @@
   },
   {
     "id": "20261221-223139-tarifa-hora-certa-o-que-muda-para-quem-t",
-    "status": "aguardando_aprovacao",
+    "status": "aprovado",
     "criado_em": "2026-12-21T22:31:39.222234-03:00",
     "formato": "short",
     "horario_publicacao": "2026-12-22T18:30:00-03:00",
@@ -4864,11 +4864,12 @@
       "rodadas": 1,
       "alertas_dossie": []
     },
-    "publicacoes": {}
+    "publicacoes": {},
+    "aprovado_por": "dono"
   },
   {
     "id": "20261221-223629-aumentou-a-energia-solar-sem-avisar-o-pr",
-    "status": "aguardando_aprovacao",
+    "status": "aprovado",
     "criado_em": "2026-12-21T22:36:29.325746-03:00",
     "formato": "short",
     "horario_publicacao": "2026-12-22T20:30:00-03:00",
@@ -4907,6 +4908,7 @@
       "rodadas": 1,
       "alertas_dossie": []
     },
-    "publicacoes": {}
+    "publicacoes": {},
+    "aprovado_por": "dono"
   }
 ]
