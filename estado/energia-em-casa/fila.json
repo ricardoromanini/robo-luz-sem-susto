@@ -4822,5 +4822,91 @@
     },
     "publicacoes": {},
     "motivo": "cena sem imagem ou texto de tela impreciso; refeito"
+  },
+  {
+    "id": "20261221-223139-tarifa-hora-certa-o-que-muda-para-quem-t",
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-21T22:31:39.222234-03:00",
+    "formato": "short",
+    "horario_publicacao": "2026-12-22T18:30:00-03:00",
+    "categoria": "solar",
+    "chave": "pauta:hora-certa-energia-solar",
+    "partes": [],
+    "titulo": "Tarifa Hora Certa: o que muda para quem tem energia solar",
+    "texto_falado": "Tem energia solar em casa? A Tarifa Hora Certa também vale para você. Segundo a ANEEL, quem já tem painéis entra aos poucos, conforme a energia que recebe da rede ou injeta nela. Em abril de 2028, a partir de 1.800 quilowatts-hora por mês. Em 2029, 1.000. Em 2031, 500. Já os novos participantes, pela regra aprovada, entram direto, com qualquer consumo. A ANEEL cita 5 de abril de 2027. A dica da ANEEL: use a energia na hora em que o sol está gerando. Você já tem painel ou vai instalar? Siga a página para entender sua conta de luz todo mês.",
+    "legenda": {
+      "social": "A Tarifa Hora Certa, aprovada pela ANEEL em 11/12/2026, também vale para quem gera a própria energia.\nQuem já tem entra por etapas: abril de 2028 (a partir de 1.800 kWh por mês), abril de 2029 (1.000 kWh) e abril de 2031 (500 kWh). Conta a energia recebida da rede ou injetada nela.\nOs benefícios e os percentuais de transição da Lei 14.300 foram preservados; muda o cálculo da compensação entre horários diferentes.\nNa simulação da ANEEL para 2028, 66% das unidades com geração distribuída teriam aumento na conta, sem mudar hábitos.\nFonte: ANEEL, notícia de 11/12/2026.\n\n⚠️ O efeito na conta depende do consumo, dos horários e das regras de compensação de cada unidade.\n\nNarração e roteiro produzidos com auxílio de IA e revisados por verificação de fatos.\n\n#energiasolar #tarifahoracerta #contadeluz #ANEEL #energia #economia",
+      "youtube": "A Tarifa Hora Certa, aprovada pela ANEEL em 11/12/2026, também vale para quem gera a própria energia.\nQuem já tem entra por etapas: abril de 2028 (a partir de 1.800 kWh por mês), abril de 2029 (1.000 kWh) e abril de 2031 (500 kWh). Conta a energia recebida da rede ou injetada nela.\nOs benefícios e os percentuais de transição da Lei 14.300 foram preservados; muda o cálculo da compensação entre horários diferentes.\nNa simulação da ANEEL para 2028, 66% das unidades com geração distribuída teriam aumento na conta, sem mudar hábitos.\nFonte: ANEEL, notícia de 11/12/2026.\n\n⚠️ O efeito na conta depende do consumo, dos horários e das regras de compensação de cada unidade.\n\nFontes:\nhttps://www.gov.br/aneel/pt-br/assuntos/noticias/2026/como-fica-a-tarifa-hora-certa-para-quem-tem-geracao-propria\n\nNarração e roteiro produzidos com auxílio de IA e revisados por verificação de fatos.\n\n#energiasolar #tarifahoracerta #contadeluz #ANEEL #energia #economia"
+    },
+    "rotulo_ia": true,
+    "voz": "Algenib (curioso_animado)",
+    "video": {
+      "modo": "github_release",
+      "asset_id": 918906283,
+      "nome": "20261221-223139-tarifa-hora-certa-o-que-muda-para-quem-t.mp4"
+    },
+    "capa": null,
+    "ia_redator": null,
+    "ia_verificador": "cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "qc": {
+      "ok": true,
+      "problemas": [],
+      "info": {
+        "duracao_s": 39.7,
+        "lufs": -13.77,
+        "fala_confere": 0.96,
+        "cortes_rapidos": true
+      }
+    },
+    "equipe": {
+      "decisao": "APROVADO",
+      "resumo": "✅ 🔎 Checador de fatos: APROVAR (nota 9, 0 obrigatório(s), 0 observação(ões))\n✅ ⚖️ Revisor jurídico e de políticas: APROVAR (nota -, 0 obrigatório(s), 0 observação(ões))\n✅ ✍️ Revisor de qualidade: APROVAR (nota -, 0 obrigatório(s), 0 observação(ões))\n✅ 🌐 Pesquisador (internet e padrão brasileiro): APROVAR (nota 9, 0 obrigatório(s), 0 observação(ões)) · 4 fonte(s) consultada(s)\n👔 Editor-chefe: APROVADO",
+      "rodadas": 1,
+      "alertas_dossie": []
+    },
+    "publicacoes": {}
+  },
+  {
+    "id": "20261221-223629-aumentou-a-energia-solar-sem-avisar-o-pr",
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-21T22:36:29.325746-03:00",
+    "formato": "short",
+    "horario_publicacao": "2026-12-22T20:30:00-03:00",
+    "categoria": "solar",
+    "chave": "pauta:solar-ampliacao-sem-autorizacao-2027",
+    "partes": [],
+    "titulo": "Aumentou a energia solar sem avisar? O prazo vai até 30/06/2027",
+    "texto_falado": "Colocou mais painéis solares e não avisou a distribuidora? Você tem prazo para regularizar. A ANEEL aprovou novas regras em 8 de dezembro de 2026. O prazo vai até 30 de junho de 2027. Quem regularizar e quitar os débitos pode manter os benefícios antigos… mas só na potência original. A parte acrescentada entra nas regras novas. E, depois do prazo, a instalação irregular inteira perde os benefícios da GD I. Vai só trocar um equipamento, sem aumentar a potência? Avise a distribuidora antes também. Seu sistema mudou desde a instalação? Siga a página para entender sua conta de luz todo mês.",
+    "legenda": {
+      "social": "Aumentou a potência da energia solar sem autorização da distribuidora? Dá para regularizar até 30 de junho de 2027.\nÉ preciso reconhecer a irregularidade, pedir a regularização e quitar os débitos da energia injetada de forma irregular. Assim, a potência originalmente aprovada pode manter os benefícios da GD I; a parte acrescentada passa para as regras de GD II ou GD III.\nDepois do prazo, a alteração irregular faz a instalação inteira perder os benefícios da GD I, e a distribuidora pode limitar ou bloquear a injeção de energia.\nFonte: ANEEL, notícia de 08/12/2026.\n\nNarração e roteiro produzidos com auxílio de IA e revisados por verificação de fatos.\n\n#energiasolar #ANEEL #contadeluz #energia #economia",
+      "youtube": "Aumentou a potência da energia solar sem autorização da distribuidora? Dá para regularizar até 30 de junho de 2027.\nÉ preciso reconhecer a irregularidade, pedir a regularização e quitar os débitos da energia injetada de forma irregular. Assim, a potência originalmente aprovada pode manter os benefícios da GD I; a parte acrescentada passa para as regras de GD II ou GD III.\nDepois do prazo, a alteração irregular faz a instalação inteira perder os benefícios da GD I, e a distribuidora pode limitar ou bloquear a injeção de energia.\nFonte: ANEEL, notícia de 08/12/2026.\n\nFontes:\nhttps://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-aprova-regras-para-combater-alteracoes-irregulares-em-micro-e-minigeracao-distribuida\n\nNarração e roteiro produzidos com auxílio de IA e revisados por verificação de fatos.\n\n#energiasolar #ANEEL #contadeluz #energia #economia"
+    },
+    "rotulo_ia": true,
+    "voz": "Fenrir (apresentador_firme)",
+    "video": {
+      "modo": "github_release",
+      "asset_id": 918921770,
+      "nome": "20261221-223629-aumentou-a-energia-solar-sem-avisar-o-pr.mp4"
+    },
+    "capa": null,
+    "ia_redator": null,
+    "ia_verificador": "cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "qc": {
+      "ok": true,
+      "problemas": [],
+      "info": {
+        "duracao_s": 46.4,
+        "lufs": -14.34,
+        "fala_confere": 1.0,
+        "cortes_rapidos": false
+      }
+    },
+    "equipe": {
+      "decisao": "APROVADO",
+      "resumo": "✅ 🔎 Checador de fatos: APROVAR (nota -, 0 obrigatório(s), 0 observação(ões))\n✅ ⚖️ Revisor jurídico e de políticas: APROVAR (nota -, 0 obrigatório(s), 0 observação(ões))\n✅ ✍️ Revisor de qualidade: APROVAR (nota 8, 0 obrigatório(s), 0 observação(ões))\n✅ 🌐 Pesquisador (internet e padrão brasileiro): APROVAR (nota 8, 0 obrigatório(s), 0 observação(ões)) · 3 fonte(s) consultada(s)\n👔 Editor-chefe: APROVADO",
+      "rodadas": 1,
+      "alertas_dossie": []
+    },
+    "publicacoes": {}
   }
 ]

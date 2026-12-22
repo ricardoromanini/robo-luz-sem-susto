@@ -1,12 +1,5 @@
 [
   {
-    "tema": "Quanto custa o airfryer na tarifa da Enel São Paulo",
-    "chave": "calc:airfryer:ELETROPAULO",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [🔎 Checador de fatos] “R$ 18”: O cálculo apresentado no dossiê é de R$ 17,76, não R$ 18. Correção: Use o valor correto de R$ 17,76\n- [✍️ Revisor de qualidade] “Quanto gasta a air fryer por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 8%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [🌐 Pesquisador (internet e padrão brasileiro)] “Tarifa residencial Enel SP”: A Enel atua em vários países, mas a tarifa mencionada não é específica do Brasil como um todo, e sim de uma região (SP). (fonte: https://pt.wikipedia.org/wiki/Enel). Correção: Tarifa residencial brasileira, considerando a variação por região",
-    "em": "2026-10-30T22:45:30.575376"
-  },
-  {
     "tema": "Quanto custa o ferro na tarifa da Equatorial Maranhão",
     "chave": "calc:ferro:EQUATORIAL MA",
     "decisao": "AJUSTAR",
@@ -1398,5 +1391,12 @@
     "decisao": "AJUSTAR",
     "correcoes": "- [✍️ Revisor de qualidade] “-”: verificador indisponível ('NoneType' object is not iterable). Correção: tentar de novo mais tarde",
     "em": "2026-12-21T21:15:30.521795"
+  },
+  {
+    "tema": "Quanto custa o airfryer na tarifa da Enel Rio",
+    "chave": "calc:airfryer:ENEL RJ",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta a air fryer por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 4%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
+    "em": "2026-12-21T22:43:46.784075"
   }
 ]
