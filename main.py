@@ -280,8 +280,7 @@ def cmd_token_tiktok(args) -> None:
     print("\nDepois de autorizar, a página mostra um CÓDIGO. Copie e cole aqui embaixo e aperte Enter.")
     codigo = input("Código: ").strip()
     dados = tiktok.trocar_codigo(codigo)
-    _gravar_env(f"TIKTOK_REFRESH_TOKEN_{args.pagina.upper().replace('-', '_')}", dados["refresh_token"])
-    carregar_env()
+    tiktok.guardar_tokens(args.pagina, dados)  # precisa de GITHUB_TOKEN (gh auth token)
     print("✅ TikTok autorizado. Escopos:", dados.get("scope"))
     print("Conta:", tiktok.perfil(carregar_pagina(args.pagina)).get("display_name", "?"))
 

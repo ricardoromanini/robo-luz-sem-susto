@@ -241,6 +241,8 @@ def _publicar_item(p: Pagina, item: dict) -> None:
             else:
                 pendente_ig = {"ig_conteiner": None, "ig_esperas": 0}
                 erros.append("instagram: o vídeo ficou mais de 2 horas processando; vou enviar de novo")
+        except tiktok.CaixaCheia as e:  # não trava as outras redes nem fica tentando: vai pelo caminho manual
+            pubs[nome] = {"id": "", "modo": "manual", "url": f"não enviado ({e})"}
         except Exception as e:  # noqa: BLE001
             if nome == "instagram":
                 pendente_ig = {"ig_conteiner": None, "ig_esperas": 0}
@@ -274,7 +276,8 @@ def _publicar_item(p: Pagina, item: dict) -> None:
             and pubs["tiktok"].get("modo") == "rascunho"):
         msg += ("\n\n📲 TikTok: o vídeo já está na sua caixa de entrada do app TikTok (notificação). Abra, cole a legenda "
                 "abaixo, ative \"Conteúdo gerado por IA\" e publique.")
-    elif concluido and item["formato"] == "short" and p.plataforma_ativa("tiktok") and "tiktok" not in pubs:
+    elif (concluido and item["formato"] == "short" and p.plataforma_ativa("tiktok")
+            and pubs.get("tiktok", {}).get("modo", "manual") == "manual"):
         msg += ("\n\n📲 TikTok (manual): poste o vídeo da prévia com a legenda abaixo e ATIVE a opção "
                 "\"Conteúdo gerado por IA\" nas configurações do post.")
     if msg and not aguardando_ig:  # com o Instagram ainda processando, o aviso sai completo no próximo ciclo

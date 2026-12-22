@@ -5,7 +5,7 @@ Dois modos (paginas/<pagina>/config.yaml → plataformas.tiktok.modo):
 - "direto": o robô publica sozinho. Enquanto o app não passa na auditoria do TikTok, só é permitido
   publicar como PRIVADO (privacidade SELF_ONLY) — por isso o padrão é "rascunho".
 
-Autorização: python main.py token-tiktok (gera TIKTOK_REFRESH_TOKEN_<PAGINA> no .env).
+Autorização: python main.py token-tiktok (as chaves ficam no cofre cifrado, motor/cofre.py).
 """
 from __future__ import annotations
 
@@ -14,6 +14,7 @@ from pathlib import Path
 
 import requests
 
+from .. import cofre
 from ..config import Pagina, env
 from ..registro import obter
 
@@ -45,18 +46,29 @@ def trocar_codigo(codigo: str) -> dict:
     return dados
 
 
+class CaixaCheia(RuntimeError):
+    """O TikTok aceita no máximo 5 rascunhos não publicados por conta em 24 h."""
+
+
+def guardar_tokens(pagina_id: str, dados: dict) -> None:
+    cofre.gravar(pagina_id, {"access_token": dados["access_token"], "refresh_token": dados["refresh_token"],
+                             "expira": time.time() + int(dados.get("expires_in", 7200)) - 300})
+
+
 def _acesso(pagina: Pagina) -> str:
+    """Cada renovação troca a chave de renovação e invalida a anterior: a nova é gravada no cofre na mesma hora."""
+    t = cofre.ler(pagina.id) or {}
+    if t.get("expira", 0) > time.time():
+        return t["access_token"]
     r = requests.post(f"{API}/oauth/token/", timeout=30, headers={"Content-Type": "application/x-www-form-urlencoded"},
                       data={"client_key": env("TIKTOK_CLIENT_KEY"), "client_secret": env("TIKTOK_CLIENT_SECRET"),
-                            "grant_type": "refresh_token", "refresh_token": env("TIKTOK_REFRESH_TOKEN", pagina.id)})
+                            "grant_type": "refresh_token",
+                            "refresh_token": t.get("refresh_token") or env("TIKTOK_REFRESH_TOKEN", pagina.id)})
     dados = r.json()
     if "access_token" not in dados:
-        raise RuntimeError(f"autorização do TikTok vencida ou inválida ({dados.get('error_description') or dados}); "
-                           "rode: python main.py token-tiktok")
-    novo = dados.get("refresh_token")
-    if novo and novo != env("TIKTOK_REFRESH_TOKEN", pagina.id):
-        # o TikTok trocou a chave de renovação: ela precisa ser atualizada no .env/Secrets (o robô avisa)
-        log.warning("TikTok devolveu uma nova chave de renovação; atualize TIKTOK_REFRESH_TOKEN (token-tiktok)")
+        raise RuntimeError("autorização do TikTok vencida ou inválida "
+                           f"({dados.get('error_description') or dados.get('error')}); rode: python main.py token-tiktok")
+    guardar_tokens(pagina.id, dados)
     return dados["access_token"]
 
 
@@ -67,6 +79,8 @@ def _h(tok: str) -> dict:
 def _checar(r: requests.Response) -> dict:
     dados = r.json()
     erro = dados.get("error", {})
+    if erro.get("code") == "spam_risk_too_many_pending_share":
+        raise CaixaCheia("a caixa de entrada do TikTok já tem 5 rascunhos esperando")
     if r.status_code >= 400 or (erro.get("code") not in (None, "ok")):
         raise RuntimeError(f"TikTok {r.status_code}: {erro.get('code')} — {erro.get('message')}")
     return dados.get("data", {})
@@ -104,7 +118,12 @@ def publicar(pagina: Pagina, video: Path, legenda: str) -> dict:
         raise RuntimeError(f"TikTok recusou o envio do arquivo: {envio.status_code} {envio.text[:200]}")
     pid = dados["publish_id"]
     for _ in range(30):  # acompanha o processamento (até ~5 min)
-        st = _checar(requests.post(f"{API}/post/publish/status/fetch/", headers=_h(tok), json={"publish_id": pid}, timeout=30))
+        try:
+            st = _checar(requests.post(f"{API}/post/publish/status/fetch/", headers=_h(tok), json={"publish_id": pid}, timeout=30))
+        except (requests.RequestException, RuntimeError, ValueError) as e:  # o arquivo já foi: reenviar duplicaria
+            log.warning("não consegui consultar o TikTok: %s", e)
+            time.sleep(10)
+            continue
         status = st.get("status", "")
         if status in ("PUBLISH_COMPLETE", "SEND_TO_USER_INBOX"):
             break

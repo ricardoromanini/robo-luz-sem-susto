@@ -108,7 +108,7 @@ plataformas:
   youtube:   {ativa: true, categoria_id: "27", rotulo_ia: true}     # 27 = Educação
   instagram: {ativa: true}
   facebook:  {ativa: true}
-  tiktok:    {ativa: true, modo_api: rascunho, arroba: "@luz.sem.susto", perfil_uploadpost: luz-sem-susto, via: uploadpost}   # TikTok: via uploadpost = publica sozinho pelo Upload-Post (conta conectada em 05/10/2026); rascunho = o robô põe o vídeo na caixa de entrada do app e você publica; direto = só depois da auditoria do TikTok
+  tiktok:    {ativa: true, modo_api: rascunho, arroba: "@luz.sem.susto", perfil_uploadpost: luz-sem-susto, via: api}   # via api = API oficial grátis (22/12/2026): o robô põe o vídeo na caixa de entrada do app e você publica; via uploadpost = serviço pago (fora de uso); modo_api direto = só depois da auditoria do TikTok
 
 hashtags_base: ["#contadeluz", "#energia", "#energiasolar", "#economia"]
 
