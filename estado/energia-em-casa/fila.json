@@ -4560,12 +4560,12 @@
   },
   {
     "id": "20261221-204331-tarifa-hora-certa-o-que-muda-para-quem-t",
-    "status": "aprovado",
+    "status": "aguardando_aprovacao",
     "criado_em": "2026-12-21T20:43:31.867011-03:00",
     "formato": "short",
     "horario_publicacao": "2026-12-22T07:30:00-03:00",
     "categoria": "solar",
-    "chave": "pauta:hora-certa-energia-solar",
+    "chave": "pauta:hora-certa-energia-solar-v1",
     "partes": [],
     "titulo": "Tarifa Hora Certa: o que muda para quem tem energia solar",
     "texto_falado": "Sua energia solar pode aumentar a conta com a nova Tarifa Hora Certa? A ANEEL aprovou em 11/12/2026 a Tarifa Hora Certa, varia por horário, vale para geração própria Proprietários entram gradualmente; a partir de abril de 2028, só acima de 1.800 kWh mensais são cobrados Novos na geração distribuída entram automaticamente na Hora Certa após 90 dias, independente de consumo Simulação 2028: 66 % aumentam conta. O efeito depende do consumo, horário e compensação Sua tarifa mudou com a Hora Certa? Salve este vídeo para consultar quando a conta chegar.",
@@ -4600,11 +4600,12 @@
       "alertas_dossie": []
     },
     "publicacoes": {},
-    "aprovado_por": "dono"
+    "aprovado_por": "dono",
+    "motivo": "aprovado antes do aviso de erro no texto; esperando nova decisão do dono"
   },
   {
     "id": "20261221-210752-regularize-seu-aumento-de-energia-solar-",
-    "status": "aguardando_aprovacao",
+    "status": "descartado",
     "criado_em": "2026-12-21T21:07:52.707911-03:00",
     "formato": "short",
     "horario_publicacao": "2026-12-22T11:30:00-03:00",
@@ -4643,6 +4644,7 @@
       "rodadas": 3,
       "alertas_dossie": []
     },
-    "publicacoes": {}
+    "publicacoes": {},
+    "motivo": "roteiro impreciso; refeito com texto conferido"
   }
 ]
