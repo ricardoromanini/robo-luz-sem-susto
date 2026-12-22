@@ -1470,55 +1470,5 @@
       "views_total": 22,
       "coletado_em": "2026-12-21T08:15:19.530155"
     }
-  },
-  {
-    "id": "20261221-213452-tarifa-hora-certa-sua-conta-de-luz-vai-m",
-    "chave": "pauta:hora-certa-quem-entra",
-    "categoria": "entenda_conta",
-    "titulo": "Tarifa Hora Certa: sua conta de luz vai mudar agora?",
-    "texto_falado": "A conta de luz vai mudar agora, com a nova Tarifa Hora Certa? Não! A ANEEL aprovou a regra em 11 de dezembro de 2026. O preço passa a variar conforme o horário. Mas a entrada automática só começa em abril de 2028… para quem gasta, em média, 1.800 quilowatts-hora ou mais por mês. Em 2029, o limite cai para 1.000. Em 2031, para 500. Vale a média dos últimos 12 meses. E quem tem Tarifa Social fica de fora. Quanto a sua casa gasta por mês? Siga a página para entender sua conta de luz todo mês.",
-    "formato": "short",
-    "horario": "11:30",
-    "publicado_em": "2026-12-22T12:26:17.864968-03:00",
-    "publicacoes": {
-      "youtube": {
-        "id": "gD3AnFFHAZY",
-        "url": "https://youtu.be/gD3AnFFHAZY",
-        "privado": false
-      },
-      "instagram": {
-        "id": "18044334908890433",
-        "url": "https://www.instagram.com/reel/DhQTIjjiomn/"
-      },
-      "facebook": {
-        "id": "1495374919240534",
-        "url": "https://www.facebook.com/reel/1495374919240534"
-      }
-    }
-  },
-  {
-    "id": "20261221-214117-tarifa-hora-certa-em-que-horario-a-luz-f",
-    "chave": "pauta:hora-certa-horarios",
-    "categoria": "entenda_conta",
-    "titulo": "Tarifa Hora Certa: em que horário a luz fica mais cara?",
-    "texto_falado": "Usar energia à noite vai custar mais caro? Na Tarifa Hora Certa, pode custar, sim. Nos dias úteis, a regra da ANEEL tem três preços. O mais caro dura três horas, geralmente no início da noite. Sábado, domingo e feriado nacional? Tarifa mais barata o dia inteiro. No exemplo da ANEEL, uma casa que gasta 600 quilowatts-hora paga hoje R$ 542. Com 5% do consumo no horário caro, cai para R$ 490. Com 20%… sobe para R$ 591. A cobrança automática só começa em 2028. Siga a página para entender sua conta de luz todo mês.",
-    "formato": "short",
-    "horario": "15:30",
-    "publicado_em": "2026-12-22T16:26:04.641509-03:00",
-    "publicacoes": {
-      "youtube": {
-        "id": "HlycuE0UD7k",
-        "url": "https://youtu.be/HlycuE0UD7k",
-        "privado": false
-      },
-      "instagram": {
-        "id": "18117696931895356",
-        "url": "https://www.instagram.com/reel/DhQumrKgovo/"
-      },
-      "facebook": {
-        "id": "1162733963429976",
-        "url": "https://www.facebook.com/reel/1162733963429976"
-      }
-    }
   }
 ]

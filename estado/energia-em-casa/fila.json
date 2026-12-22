@@ -4649,7 +4649,7 @@
   },
   {
     "id": "20261221-213452-tarifa-hora-certa-sua-conta-de-luz-vai-m",
-    "status": "erro",
+    "status": "aprovado",
     "criado_em": "2026-12-21T21:34:52.320569-03:00",
     "formato": "short",
     "horario_publicacao": "2026-12-22T11:30:00-03:00",
@@ -4704,12 +4704,12 @@
       }
     },
     "aprovado_por": "dono",
-    "tentativas": 3,
+    "tentativas": 0,
     "publicado_em": null
   },
   {
     "id": "20261221-214117-tarifa-hora-certa-em-que-horario-a-luz-f",
-    "status": "erro",
+    "status": "aprovado",
     "criado_em": "2026-12-21T21:41:17.368330-03:00",
     "formato": "short",
     "horario_publicacao": "2026-12-22T15:30:00-03:00",
@@ -4764,7 +4764,7 @@
       }
     },
     "aprovado_por": "dono",
-    "tentativas": 3,
+    "tentativas": 0,
     "publicado_em": null
   },
   {
@@ -4912,7 +4912,7 @@
       }
     },
     "aprovado_por": "dono",
-    "tentativas": 1,
+    "tentativas": 0,
     "publicado_em": null
   },
   {
