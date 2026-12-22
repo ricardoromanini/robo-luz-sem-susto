@@ -4748,8 +4748,24 @@
       "rodadas": 1,
       "alertas_dossie": []
     },
-    "publicacoes": {},
-    "aprovado_por": "dono"
+    "publicacoes": {
+      "youtube": {
+        "id": "HlycuE0UD7k",
+        "url": "https://youtu.be/HlycuE0UD7k",
+        "privado": false
+      },
+      "instagram": {
+        "id": "18117696931895356",
+        "url": "https://www.instagram.com/reel/DhQumrKgovo/"
+      },
+      "facebook": {
+        "id": "1162733963429976",
+        "url": "https://www.facebook.com/reel/1162733963429976"
+      }
+    },
+    "aprovado_por": "dono",
+    "tentativas": 1,
+    "publicado_em": null
   },
   {
     "id": "20261221-214446-tarifa-hora-certa-o-que-muda-para-quem-t",
