@@ -1530,5 +1530,35 @@
         "url": "rascunho no app TikTok"
       }
     }
+  },
+  {
+    "id": "20261221-223139-tarifa-hora-certa-o-que-muda-para-quem-t",
+    "chave": "pauta:hora-certa-energia-solar",
+    "categoria": "solar",
+    "titulo": "Tarifa Hora Certa: o que muda para quem tem energia solar",
+    "texto_falado": "Tem energia solar em casa? A Tarifa Hora Certa também vale para você. Segundo a ANEEL, quem já tem painéis entra aos poucos, conforme a energia que recebe da rede ou injeta nela. Em abril de 2028, a partir de 1.800 quilowatts-hora por mês. Em 2029, 1.000. Em 2031, 500. Já os novos participantes, pela regra aprovada, entram direto, com qualquer consumo. A ANEEL cita 5 de abril de 2027. A dica da ANEEL: use a energia na hora em que o sol está gerando. Você já tem painel ou vai instalar? Siga a página para entender sua conta de luz todo mês.",
+    "formato": "short",
+    "horario": "18:30",
+    "publicado_em": "2026-12-22T19:26:21.086032-03:00",
+    "publicacoes": {
+      "youtube": {
+        "id": "XqpafGfQlQc",
+        "url": "https://youtu.be/XqpafGfQlQc",
+        "privado": false
+      },
+      "instagram": {
+        "id": "18078318017786520",
+        "url": "https://www.instagram.com/reel/DhRDNHCuxDQ/"
+      },
+      "facebook": {
+        "id": "29898559873131581",
+        "url": "https://www.facebook.com/reel/29898559873131581"
+      },
+      "tiktok": {
+        "id": "v_inbox_file~v2.7722257920708134933",
+        "modo": "rascunho",
+        "url": "rascunho no app TikTok"
+      }
+    }
   }
 ]
