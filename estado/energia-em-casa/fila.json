@@ -4714,7 +4714,7 @@
   },
   {
     "id": "20261221-214117-tarifa-hora-certa-em-que-horario-a-luz-f",
-    "status": "aprovado",
+    "status": "publicado",
     "criado_em": "2026-12-21T21:41:17.368330-03:00",
     "formato": "short",
     "horario_publicacao": "2026-12-22T15:30:00-03:00",
@@ -4766,11 +4766,16 @@
       "facebook": {
         "id": "1162733963429976",
         "url": "https://www.facebook.com/reel/1162733963429976"
+      },
+      "tiktok": {
+        "id": "v_inbox_file~v2.7722252830656170004",
+        "modo": "rascunho",
+        "url": "rascunho no app TikTok"
       }
     },
     "aprovado_por": "dono",
     "tentativas": 0,
-    "publicado_em": null
+    "publicado_em": "2026-12-22T19:06:17.172317-03:00"
   },
   {
     "id": "20261221-214446-tarifa-hora-certa-o-que-muda-para-quem-t",
