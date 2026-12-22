@@ -4896,8 +4896,24 @@
       "rodadas": 1,
       "alertas_dossie": []
     },
-    "publicacoes": {},
-    "aprovado_por": "dono"
+    "publicacoes": {
+      "youtube": {
+        "id": "XqpafGfQlQc",
+        "url": "https://youtu.be/XqpafGfQlQc",
+        "privado": false
+      },
+      "instagram": {
+        "id": "18078318017786520",
+        "url": "https://www.instagram.com/reel/DhRDNHCuxDQ/"
+      },
+      "facebook": {
+        "id": "29898559873131581",
+        "url": "https://www.facebook.com/reel/29898559873131581"
+      }
+    },
+    "aprovado_por": "dono",
+    "tentativas": 1,
+    "publicado_em": null
   },
   {
     "id": "20261221-223629-aumentou-a-energia-solar-sem-avisar-o-pr",
