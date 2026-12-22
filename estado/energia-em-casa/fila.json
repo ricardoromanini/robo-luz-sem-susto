@@ -4688,8 +4688,24 @@
       "rodadas": 1,
       "alertas_dossie": []
     },
-    "publicacoes": {},
-    "aprovado_por": "dono"
+    "publicacoes": {
+      "youtube": {
+        "id": "gD3AnFFHAZY",
+        "url": "https://youtu.be/gD3AnFFHAZY",
+        "privado": false
+      },
+      "instagram": {
+        "id": "18044334908890433",
+        "url": "https://www.instagram.com/reel/DhQTIjjiomn/"
+      },
+      "facebook": {
+        "id": "1495374919240534",
+        "url": "https://www.facebook.com/reel/1495374919240534"
+      }
+    },
+    "aprovado_por": "dono",
+    "tentativas": 1,
+    "publicado_em": null
   },
   {
     "id": "20261221-214117-tarifa-hora-certa-em-que-horario-a-luz-f",
