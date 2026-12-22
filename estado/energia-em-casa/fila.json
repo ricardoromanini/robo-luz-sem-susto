@@ -4649,7 +4649,7 @@
   },
   {
     "id": "20261221-213452-tarifa-hora-certa-sua-conta-de-luz-vai-m",
-    "status": "aguardando_aprovacao",
+    "status": "descartado",
     "criado_em": "2026-12-21T21:34:52.320569-03:00",
     "formato": "short",
     "horario_publicacao": "2026-12-22T11:30:00-03:00",
@@ -4688,7 +4688,8 @@
       "rodadas": 1,
       "alertas_dossie": []
     },
-    "publicacoes": {}
+    "publicacoes": {},
+    "motivo": "cena sem imagem ou texto de tela impreciso; refeito"
   },
   {
     "id": "20261221-214117-tarifa-hora-certa-em-que-horario-a-luz-f",
@@ -4735,7 +4736,7 @@
   },
   {
     "id": "20261221-214446-tarifa-hora-certa-o-que-muda-para-quem-t",
-    "status": "aguardando_aprovacao",
+    "status": "descartado",
     "criado_em": "2026-12-21T21:44:46.214028-03:00",
     "formato": "short",
     "horario_publicacao": "2026-12-22T18:30:00-03:00",
@@ -4774,11 +4775,12 @@
       "rodadas": 1,
       "alertas_dossie": []
     },
-    "publicacoes": {}
+    "publicacoes": {},
+    "motivo": "cena sem imagem ou texto de tela impreciso; refeito"
   },
   {
     "id": "20261221-215038-aumentou-a-energia-solar-sem-avisar-o-pr",
-    "status": "aguardando_aprovacao",
+    "status": "descartado",
     "criado_em": "2026-12-21T21:50:38.945040-03:00",
     "formato": "short",
     "horario_publicacao": "2026-12-22T20:30:00-03:00",
@@ -4817,6 +4819,7 @@
       "rodadas": 1,
       "alertas_dossie": []
     },
-    "publicacoes": {}
+    "publicacoes": {},
+    "motivo": "cena sem imagem ou texto de tela impreciso; refeito"
   }
 ]
