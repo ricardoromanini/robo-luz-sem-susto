@@ -4557,5 +4557,91 @@
       "alertas_dossie": []
     },
     "publicacoes": {}
+  },
+  {
+    "id": "20261221-204331-tarifa-hora-certa-o-que-muda-para-quem-t",
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-21T20:43:31.867011-03:00",
+    "formato": "short",
+    "horario_publicacao": "2026-12-22T07:30:00-03:00",
+    "categoria": "solar",
+    "chave": "pauta:hora-certa-energia-solar",
+    "partes": [],
+    "titulo": "Tarifa Hora Certa: o que muda para quem tem energia solar",
+    "texto_falado": "Sua energia solar pode aumentar a conta com a nova Tarifa Hora Certa? A ANEEL aprovou em 11/12/2026 a Tarifa Hora Certa, varia por horário, vale para geração própria Proprietários entram gradualmente; a partir de abril de 2028, só acima de 1.800 kWh mensais são cobrados Novos na geração distribuída entram automaticamente na Hora Certa após 90 dias, independente de consumo Simulação 2028: 66 % aumentam conta. O efeito depende do consumo, horário e compensação Sua tarifa mudou com a Hora Certa? Salve este vídeo para consultar quando a conta chegar.",
+    "legenda": {
+      "social": "Entenda como a nova Tarifa Hora Certa afeta quem já tem ou pretende instalar energia solar.\nA regra vale a partir de 90 dias da publicação e pode mudar sua conta mesmo sem mudar hábitos.\nVeja o que a simulação da ANEEL indica para 2028.\nFonte: ANEEL, notícia de 11/12/2026\n\n⚠️ O efeito na conta depende do consumo, dos horários e das regras de compensação de cada unidade.\n\nNarração e roteiro produzidos com auxílio de IA e revisados por verificação de fatos.\n\n#energiasolar #tarifahoracerta #contadeluz #energia #economia",
+      "youtube": "Entenda como a nova Tarifa Hora Certa afeta quem já tem ou pretende instalar energia solar.\nA regra vale a partir de 90 dias da publicação e pode mudar sua conta mesmo sem mudar hábitos.\nVeja o que a simulação da ANEEL indica para 2028.\nFonte: ANEEL, notícia de 11/12/2026\n\n⚠️ O efeito na conta depende do consumo, dos horários e das regras de compensação de cada unidade.\n\nFontes:\nhttps://www.gov.br/aneel/pt-br/assuntos/noticias/2026/como-fica-a-tarifa-hora-certa-para-quem-tem-geracao-propria\n\nNarração e roteiro produzidos com auxílio de IA e revisados por verificação de fatos.\n\n#energiasolar #tarifahoracerta #contadeluz #energia #economia"
+    },
+    "rotulo_ia": true,
+    "voz": "Algenib (curioso_animado)",
+    "video": {
+      "modo": "github_release",
+      "asset_id": 918546709,
+      "nome": "20261221-204331-tarifa-hora-certa-o-que-muda-para-quem-t.mp4"
+    },
+    "capa": null,
+    "ia_redator": "cloudflare/@cf/openai/gpt-oss-120b",
+    "ia_verificador": "cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "qc": {
+      "ok": true,
+      "problemas": [],
+      "info": {
+        "duracao_s": 44.1,
+        "lufs": -14.1,
+        "fala_confere": 0.94,
+        "cortes_rapidos": false
+      }
+    },
+    "equipe": {
+      "decisao": "APROVADO",
+      "resumo": "✅ 🔎 Checador de fatos: APROVAR (nota -, 0 obrigatório(s), 0 observação(ões))\n✅ ⚖️ Revisor jurídico e de políticas: APROVAR (nota -, 0 obrigatório(s), 0 observação(ões))\n✅ ✍️ Revisor de qualidade: APROVAR (nota 8, 0 obrigatório(s), 0 observação(ões))\n✅ 🌐 Pesquisador (internet e padrão brasileiro): APROVAR (nota 8, 0 obrigatório(s), 0 observação(ões)) · 4 fonte(s) consultada(s)\n👔 Editor-chefe: APROVADO",
+      "rodadas": 3,
+      "alertas_dossie": []
+    },
+    "publicacoes": {}
+  },
+  {
+    "id": "20261221-210752-regularize-seu-aumento-de-energia-solar-",
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-21T21:07:52.707911-03:00",
+    "formato": "short",
+    "horario_publicacao": "2026-12-22T11:30:00-03:00",
+    "categoria": "solar",
+    "chave": "pauta:solar-ampliacao-sem-autorizacao-2027",
+    "partes": [],
+    "titulo": "Regularize seu aumento de energia solar antes de 30/06/2027",
+    "texto_falado": "Aumentou a potência dos seus painéis solares sem comunicar a distribuidora? A ANEEL aprovou em 8 de dezembro de 2026 novas regras contra essa prática fonte ANEEL Até 30 de junho de 2027, quem regularizar mantém benefícios da GD I Reconheça a irregularidade, peça regularização, quite débitos e avise a distribuidora Trocar equipamento sem aumentar potência não exige novo orçamento, mas avise antes Sua instalação solar foi modificada sem aviso? Salve este vídeo para consultar quando a conta chegar",
+    "legenda": {
+      "social": "⚡️ A ANEEL mudou as regras para quem aumenta a potência solar sem avisar.\nAté 30 de junho de 2027 você pode regularizar e manter os benefícios da GD I.\nDepois disso, a instalação perde esses benefícios e a distribuidora pode bloquear a injeção.\nSe precisar trocar equipamentos, avise a distribuidora antes.\nFique atento e evite surpresas na conta.\nFonte: ANEEL (08/12/2026).\n\nNarração e roteiro produzidos com auxílio de IA e revisados por verificação de fatos.\n\n#energiaSolar #ANEEL #regularização #contadeenergia #GD1 #contadeluz #energia #energiasolar #economia",
+      "youtube": "⚡️ A ANEEL mudou as regras para quem aumenta a potência solar sem avisar.\nAté 30 de junho de 2027 você pode regularizar e manter os benefícios da GD I.\nDepois disso, a instalação perde esses benefícios e a distribuidora pode bloquear a injeção.\nSe precisar trocar equipamentos, avise a distribuidora antes.\nFique atento e evite surpresas na conta.\nFonte: ANEEL (08/12/2026).\n\nFontes:\nhttps://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-aprova-regras-para-combater-alteracoes-irregulares-em-micro-e-minigeracao-distribuida\n\nNarração e roteiro produzidos com auxílio de IA e revisados por verificação de fatos.\n\n#energiaSolar #ANEEL #regularização #contadeenergia #GD1 #contadeluz #energia #energiasolar #economia"
+    },
+    "rotulo_ia": true,
+    "voz": "Fenrir (apresentador_firme)",
+    "video": {
+      "modo": "github_release",
+      "asset_id": 918655065,
+      "nome": "20261221-210752-regularize-seu-aumento-de-energia-solar-.mp4"
+    },
+    "capa": null,
+    "ia_redator": "cloudflare/@cf/openai/gpt-oss-120b",
+    "ia_verificador": "cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "qc": {
+      "ok": true,
+      "problemas": [],
+      "info": {
+        "duracao_s": 38.6,
+        "lufs": -14.57,
+        "fala_confere": 0.98,
+        "cortes_rapidos": true
+      }
+    },
+    "equipe": {
+      "decisao": "APROVADO",
+      "resumo": "✅ 🔎 Checador de fatos: APROVAR (nota -, 0 obrigatório(s), 0 observação(ões))\n✅ ⚖️ Revisor jurídico e de políticas: APROVAR (nota -, 0 obrigatório(s), 0 observação(ões))\n✅ ✍️ Revisor de qualidade: APROVAR (nota 8, 0 obrigatório(s), 0 observação(ões))\n✅ 🌐 Pesquisador (internet e padrão brasileiro): APROVAR (nota 9, 0 obrigatório(s), 0 observação(ões)) · 3 fonte(s) consultada(s)\n👔 Editor-chefe: APROVADO",
+      "rodadas": 3,
+      "alertas_dossie": []
+    },
+    "publicacoes": {}
   }
 ]

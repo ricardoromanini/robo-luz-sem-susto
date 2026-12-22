@@ -1,75 +1,5 @@
 [
   {
-    "tema": "Quanto custa o chuveiro na tarifa da Cemig",
-    "chave": "calc:chuveiro:CEMIG-D",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o chuveiro elétrico por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 12%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-10-28T22:54:10.063883"
-  },
-  {
-    "tema": "Quanto custa o ferro na tarifa da RGE",
-    "chave": "calc:ferro:RGE",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ferro de passar por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 11%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-10-28T22:58:47.583902"
-  },
-  {
-    "tema": "Quanto custa o chuveiro na tarifa da RGE",
-    "chave": "calc:chuveiro:RGE",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o chuveiro elétrico por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 12%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-10-28T23:04:01.648548"
-  },
-  {
-    "tema": "Quanto custa o chuveiro na tarifa da Celesc",
-    "chave": "calc:chuveiro:CELESC",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o chuveiro elétrico por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 8%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-10-28T23:10:32.176195"
-  },
-  {
-    "tema": "Quanto custa o airfryer na tarifa da Enel Ceará",
-    "chave": "calc:airfryer:ENEL CE",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta a air fryer por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 2%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-10-28T23:13:12.197456"
-  },
-  {
-    "tema": "Quanto custa o ferro na tarifa da Energisa Mato Grosso do Sul",
-    "chave": "calc:ferro:EMS",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [🔎 Checador de fatos] “Um ferro de 1,2 kW, usado 1 h por semana, consome cerca de 5 kWh por mês.”: O dossiê informa que o consumo estimado é de 5,1 kWh por mês, não 5 kWh.. Correção: Use o valor correto de 5,1 kWh por mês, conforme o dossiê.\n- [✍️ Revisor de qualidade] “Quanto gasta o ferro de passar por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 4%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-10-30T22:28:03.417999"
-  },
-  {
-    "tema": "Quanto custa o ferro na tarifa da Neoenergia Brasília",
-    "chave": "calc:ferro:Neoenergia Brasília",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ferro de passar por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 7%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [🌐 Pesquisador (internet e padrão brasileiro)] “Neoenergia Brasília”: A empresa de distribuição de energia elétrica mencionada é a Neoenergia Coelba, não a Neoenergia Brasília. (fonte: https://pt.wikipedia.org/wiki/Neoenergia_Coelba). Correção: Neoenergia Coelba",
-    "em": "2026-10-30T22:31:44.084049"
-  },
-  {
-    "tema": "Quanto custa o airfryer na tarifa da RGE",
-    "chave": "calc:airfryer:RGE",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta a air fryer por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 7%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [🌐 Pesquisador (internet e padrão brasileiro)] “Tarifa residencial convencional da RGE: 94 centavos por kWh, sem impostos nem bandeira”: A tarifa de energia pode variar por região e empresa de distribuição de energia, mas o exemplo dado é específico da RGE, que atua no Rio Grande do Sul. No entanto, a Neoenergia Pernambuco, mencionada na evidência [1], atua em Pernambuco e tem sua própria tarifa. Além disso, a tarifa de 94 centavos por kWh pode não ser representativa de todas as regiões do Brasil. (fonte: https://pt.wikipedia.org/wiki/Neoenergia_Pernambuco). Correção: Incluir uma nota sobre a variação de tarifa por região e empresa de distribuição de energia",
-    "em": "2026-10-30T22:34:20.869144"
-  },
-  {
-    "tema": "Quanto custa o ar na tarifa da Neoenergia Coelba",
-    "chave": "calc:ar:COELBA",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 10%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [🌐 Pesquisador (internet e padrão brasileiro)] “Neoenergia Coelba”: A empresa mencionada no texto é a Neoenergia Coelba, mas a evidencia [2] fala sobre a Neoenergia COSERN, que atua no Rio Grande do Norte. A Neoenergia Coelba atua na Bahia. (fonte: https://pt.wikipedia.org/wiki/Neoenergia_COSERN). Correção: Neoenergia COSERN",
-    "em": "2026-10-30T22:38:19.923189"
-  },
-  {
-    "tema": "Quanto custa o ar na tarifa da Equatorial Goiás",
-    "chave": "calc:ar:EQUATORIAL GO",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 5%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-10-30T22:42:47.645436"
-  },
-  {
     "tema": "Quanto custa o airfryer na tarifa da Enel São Paulo",
     "chave": "calc:airfryer:ELETROPAULO",
     "decisao": "AJUSTAR",
@@ -1398,5 +1328,75 @@
     "decisao": "AJUSTAR",
     "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o chuveiro elétrico por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 11%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
     "em": "2026-12-20T22:34:32.007010"
+  },
+  {
+    "tema": "Tarifa Hora Certa aprovada pela ANEEL: quem entra e quando começa",
+    "chave": "pauta:hora-certa-quem-entra",
+    "decisao": "AJUSTAR",
+    "correcoes": "",
+    "em": "2026-12-21T20:32:03.690833"
+  },
+  {
+    "tema": "Tarifa Hora Certa: em que horário a luz fica mais cara e quanto isso pesa numa casa de 600 kWh",
+    "chave": "pauta:hora-certa-horarios",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “-”: verificador indisponível ('NoneType' object is not iterable). Correção: tentar de novo mais tarde",
+    "em": "2026-12-21T20:36:49.461436"
+  },
+  {
+    "tema": "Tarifa Hora Certa para quem tem ou vai instalar energia solar",
+    "chave": "pauta:hora-certa-energia-solar",
+    "decisao": "AJUSTAR",
+    "correcoes": "",
+    "em": "2026-12-21T20:43:31.399832"
+  },
+  {
+    "tema": "Tarifa Hora Certa aprovada pela ANEEL: quem entra e quando começa",
+    "chave": "pauta:hora-certa-quem-entra",
+    "decisao": "AJUSTAR",
+    "correcoes": "",
+    "em": "2026-12-21T20:46:51.820133"
+  },
+  {
+    "tema": "Tarifa Hora Certa: em que horário a luz fica mais cara e quanto isso pesa numa casa de 600 kWh",
+    "chave": "pauta:hora-certa-horarios",
+    "decisao": "AJUSTAR",
+    "correcoes": "",
+    "em": "2026-12-21T20:50:16.277723"
+  },
+  {
+    "tema": "Tarifa Hora Certa aprovada pela ANEEL: quem entra e quando começa",
+    "chave": "pauta:hora-certa-quem-entra",
+    "decisao": "AJUSTAR",
+    "correcoes": "",
+    "em": "2026-12-21T21:01:17.436145"
+  },
+  {
+    "tema": "Tarifa Hora Certa: em que horário a luz fica mais cara e quanto isso pesa numa casa de 600 kWh",
+    "chave": "pauta:hora-certa-horarios",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [🔎 Checador de fatos] “-”: verificador indisponível ('NoneType' object is not iterable). Correção: tentar de novo mais tarde",
+    "em": "2026-12-21T21:05:23.845038"
+  },
+  {
+    "tema": "Aumentou a energia solar sem avisar a distribuidora? O prazo para regularizar vai até 30 de junho de 2027",
+    "chave": "pauta:solar-ampliacao-sem-autorizacao-2027",
+    "decisao": "AJUSTAR",
+    "correcoes": "",
+    "em": "2026-12-21T21:07:52.218924"
+  },
+  {
+    "tema": "Tarifa Hora Certa aprovada pela ANEEL: quem entra e quando começa",
+    "chave": "pauta:hora-certa-quem-entra",
+    "decisao": "AJUSTAR",
+    "correcoes": "",
+    "em": "2026-12-21T21:11:44.184156"
+  },
+  {
+    "tema": "Tarifa Hora Certa: em que horário a luz fica mais cara e quanto isso pesa numa casa de 600 kWh",
+    "chave": "pauta:hora-certa-horarios",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “-”: verificador indisponível ('NoneType' object is not iterable). Correção: tentar de novo mais tarde",
+    "em": "2026-12-21T21:15:30.521795"
   }
 ]
