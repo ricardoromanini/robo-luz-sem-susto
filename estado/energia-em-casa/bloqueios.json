@@ -1,40 +1,5 @@
 [
   {
-    "tema": "Quanto custa o ar na tarifa da Enel Rio",
-    "chave": "calc:ar:ENEL RJ",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 7%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-11-02T22:22:04.294473"
-  },
-  {
-    "tema": "Quanto custa o chuveiro na tarifa da Equatorial Piauí",
-    "chave": "calc:chuveiro:EQUATORIAL PI",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [🔎 Checador de fatos] “Equatorial Energia Alagoas cobra R$ 0,947 por kWh na tarifa residencial convencional”: O dossiê menciona Equatorial Piauí (PI), não Alagoas. Correção: Equatorial Piauí (PI) cobra R$ 0,947 por kWh na tarifa residencial convencional\n- [✍️ Revisor de qualidade] “Quanto gasta o chuveiro elétrico por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 11%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-11-02T22:25:16.726588"
-  },
-  {
-    "tema": "Quanto custa o airfryer na tarifa da EDP Espírito Santo",
-    "chave": "calc:airfryer:EDP ES",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta a air fryer por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 10%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-11-02T22:27:14.524338"
-  },
-  {
-    "tema": "Quanto custa o airfryer na tarifa da CPFL Piratininga",
-    "chave": "calc:airfryer:CPFL-PIRATINING",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta a air fryer por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 6%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-11-02T22:29:22.132417"
-  },
-  {
-    "tema": "Quanto custa o chuveiro na tarifa da Cemig",
-    "chave": "calc:chuveiro:CEMIG-D",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o chuveiro elétrico por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 13%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-11-02T22:32:18.909957"
-  },
-  {
     "tema": "Quanto custa o chuveiro na tarifa da Equatorial Piauí",
     "chave": "calc:chuveiro:EQUATORIAL PI",
     "decisao": "AJUSTAR",
@@ -1398,5 +1363,40 @@
     "decisao": "AJUSTAR",
     "correcoes": "- [⚖️ Revisor jurídico e de políticas] “rouba”: acusação/termo ofensivo (risco de difamação). Correção: remova ou reescreva este trecho\n- [✍️ Revisor de qualidade] “Quanto gasta o ferro de passar por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 9%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
     "em": "2026-12-23T22:33:13.085421"
+  },
+  {
+    "tema": "Quanto custa o ar na tarifa da CEA Equatorial",
+    "chave": "calc:ar:CEA",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 0%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
+    "em": "2026-12-24T22:12:59.306802"
+  },
+  {
+    "tema": "Quanto custa o ar na tarifa da EDP São Paulo",
+    "chave": "calc:ar:EDP SP",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 1%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta\nSabia que deixar o ar-condicionado ligado oito horas por noite custa mais de duzentos reais?”: Repetição de informação logo no início; o gancho poderia ser mais direto e impactante. Correção: Começar com a afirmação impactante: \"Deixar o ar‑condicionado 8 h por noite pode acrescentar mais de R$200 na sua conta de luz. Veja como calculamos.\"",
+    "em": "2026-12-24T22:17:42.155158"
+  },
+  {
+    "tema": "Quanto custa o ferro na tarifa da Energisa Rondônia",
+    "chave": "calc:ferro:ERO",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [🔎 Checador de fatos] “Uma hora de ferro de passar por semana pode custar cerca de cinco reais no mês.”: O dossier indica custo de R$4,56 apenas da tarifa, sem impostos; o valor final pode ser maior, mas o texto não especifica que o \"cerca de cinco reais\" inclui impostos, gerando interpretação enganosa.. Correção: Reescrever para algo como: \"Uma hora de ferro de passar por semana pode custar cerca de R$4,56 por mês apenas da tarifa, ficando um pouco mais alto quando incluídos impostos e bandeira.\"\n- [✍️ Revisor de qualidade] “Quanto gasta o ferro de passar por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 4%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
+    "em": "2026-12-24T22:29:26.512676"
+  },
+  {
+    "tema": "Quanto custa o ferro na tarifa da Energisa Rondônia",
+    "chave": "calc:ferro:ERO",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [🔎 Checador de fatos] “56”: o número 56 não está no dossiê. Correção: remova ou troque por um número que esteja no dossiê\n- [✍️ Revisor de qualidade] “Quanto gasta o ferro de passar por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 2%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [✍️ Revisor de qualidade] “Um ferro de 1200 watts consome estimados 5,1 quilowatt-hora por mês nessa rotina.”: Erro de concordância e construção confusa. Correção: Um ferro de 1200 W consome, estimado, 5,1 kWh por mês nessa rotina.\n- [✍️ Revisor de qualidade] “Lembre que impostos e bandeiras elevam o valor, e a potência varia por modelo.”: Formulação pouco natural; pode ficar mais claro. Correção: Lembre‑se de que impostos e bandeiras aumentam o valor final, e a potência varia conforme o modelo.\n- [✍️ Revisor de qualidade] “Você sabe quanto o ferro de passar consome no final do mês? Usar um aparelho de 1.200 W por 1 hora por semana consome cerca de 5,1 kWh no mês.”: Redundância com informações já apresentadas anteriormente. Correção: (Remover este bloco ou resumir em uma frase curta, pois a informação já foi dada).",
+    "em": "2026-12-24T22:32:56.014521"
+  },
+  {
+    "tema": "Quanto custa o chuveiro na tarifa da Energisa Mato Grosso",
+    "chave": "calc:chuveiro:EMT",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [🔎 Checador de fatos] “Você sabia que um banho diário de quinze minutos pode encarecer bastante sua conta?”: A afirmação é qualitativa e não tem fonte no dossiê nem é um conhecimento geral verificável; pode induzir ao erro ao sugerir aumento significativo sem dados.. Correção: Reescrever usando dados do dossiê, por exemplo: \"Um banho diário de quinze minutos pode acrescentar cerca de R$ 37,10 à sua conta, considerando apenas a tarifa de energia sem impostos ou bandeiras.\"\n- [✍️ Revisor de qualidade] “Quanto gasta o chuveiro elétrico por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 4%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
+    "em": "2026-12-24T22:36:16.961558"
   }
 ]
