@@ -4710,7 +4710,8 @@
     },
     "aprovado_por": "dono",
     "tentativas": 0,
-    "publicado_em": "2026-12-22T18:49:48.093656-03:00"
+    "publicado_em": "2026-12-22T18:49:48.093656-03:00",
+    "video_apagado": true
   },
   {
     "id": "20261221-214117-tarifa-hora-certa-em-que-horario-a-luz-f",
