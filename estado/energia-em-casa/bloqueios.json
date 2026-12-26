@@ -1,33 +1,5 @@
 [
   {
-    "tema": "Quanto custa o chuveiro na tarifa da Equatorial Piauí",
-    "chave": "calc:chuveiro:EQUATORIAL PI",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [🔎 Checador de fatos] “40”: o número 40 não está no dossiê. Correção: remova ou troque por um número que esteja no dossiê\n- [✍️ Revisor de qualidade] “Quanto gasta o chuveiro elétrico por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 8%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [🌐 Pesquisador (internet e padrão brasileiro)] “Equatorial Piauí”: A empresa mencionada na evidência é a Equatorial Energia Alagoas, não a Equatorial Piauí. (fonte: https://pt.wikipedia.org/wiki/Equatorial_Energia_Alagoas). Correção: Substituir por uma empresa de energia elétrica que atua no estado onde o vídeo é destinado.",
-    "em": "2026-11-02T22:35:34.478498"
-  },
-  {
-    "tema": "Quanto custa o airfryer na tarifa da Neoenergia Coelba",
-    "chave": "calc:airfryer:COELBA",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta a air fryer por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 5%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [🌐 Pesquisador (internet e padrão brasileiro)] “Neoenergia Coelba”: A empresa mencionada no texto é a Neoenergia Coelba, mas a evidência [1] fala sobre a Neoenergia COSERN, que é uma empresa de distribuição de energia elétrica que atua no estado do Rio Grande do Norte. (fonte: https://pt.wikipedia.org/wiki/Neoenergia_COSERN). Correção: Neoenergia COSERN",
-    "em": "2026-11-02T22:39:10.846875"
-  },
-  {
-    "tema": "Quanto custa o ferro na tarifa da Copel",
-    "chave": "calc:ferro:COPEL-DIS",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [🔎 Checador de fatos] “quase quatro reais”: o cálculo apresentado no texto é de R$ 3,95, que não é exatamente 'quase quatro reais'. Correção: use o valor exato de R$ 3,95\n- [✍️ Revisor de qualidade] “Quanto gasta o ferro de passar por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 4%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [🌐 Pesquisador (internet e padrão brasileiro)] “ferro”: o texto se refere a 'ferro' em vez de 'ferro de passar' (fonte: https://pt.wikipedia.org/wiki/Ferro_fundido). Correção: ferro de passar",
-    "em": "2026-11-02T22:45:41.954653"
-  },
-  {
-    "tema": "Quanto custa o chuveiro na tarifa da Energisa Paraíba",
-    "chave": "calc:chuveiro:EPB",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [🔎 Checador de fatos] “Um chuveiro de 5,5 kW pode custar quase trinta reais por mês?”: O texto afirma que o chuveiro pode custar quase trinta reais por mês, mas o cálculo apresentado mais tarde no texto é de R$ 29,28 por mês, o que é próximo, mas não exatamente 'quase trinta reais'.. Correção: Reescrever para refletir o cálculo apresentado: 'Um chuveiro de 5,5 kW pode custar aproximadamente R$ 29,28 por mês?'\n- [✍️ Revisor de qualidade] “Quanto gasta o chuveiro elétrico por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 13%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-11-02T22:49:53.944859"
-  },
-  {
     "tema": "Quanto custa o ferro na tarifa da CEEE Equatorial",
     "chave": "calc:ferro:CEEE-D",
     "decisao": "AJUSTAR",
@@ -1398,5 +1370,33 @@
     "decisao": "AJUSTAR",
     "correcoes": "- [🔎 Checador de fatos] “Você sabia que um banho diário de quinze minutos pode encarecer bastante sua conta?”: A afirmação é qualitativa e não tem fonte no dossiê nem é um conhecimento geral verificável; pode induzir ao erro ao sugerir aumento significativo sem dados.. Correção: Reescrever usando dados do dossiê, por exemplo: \"Um banho diário de quinze minutos pode acrescentar cerca de R$ 37,10 à sua conta, considerando apenas a tarifa de energia sem impostos ou bandeiras.\"\n- [✍️ Revisor de qualidade] “Quanto gasta o chuveiro elétrico por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 4%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
     "em": "2026-12-24T22:36:16.961558"
+  },
+  {
+    "tema": "Quanto custa o airfryer na tarifa da Energisa Sergipe",
+    "chave": "calc:airfryer:ESE",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta a air fryer por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 5%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
+    "em": "2026-12-25T22:11:29.186529"
+  },
+  {
+    "tema": "Quanto custa o airfryer na tarifa da Equatorial Goiás",
+    "chave": "calc:airfryer:EQUATORIAL GO",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta a air fryer por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 6%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
+    "em": "2026-12-25T22:15:05.331291"
+  },
+  {
+    "tema": "Quanto custa o airfryer na tarifa da Neoenergia Coelba",
+    "chave": "calc:airfryer:COELBA",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta a air fryer por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 5%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
+    "em": "2026-12-25T22:17:29.198194"
+  },
+  {
+    "tema": "Quanto custa o chuveiro na tarifa da CPFL Paulista",
+    "chave": "calc:chuveiro:CPFL-PAULISTA",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o chuveiro elétrico por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 9%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
+    "em": "2026-12-25T22:20:26.528566"
   }
 ]
