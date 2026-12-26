@@ -1,12 +1,5 @@
 [
   {
-    "tema": "Quanto custa o ferro na tarifa da CEEE Equatorial",
-    "chave": "calc:ferro:CEEE-D",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ferro de passar por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 5%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-11-02T22:55:53.019460"
-  },
-  {
     "tema": "Quanto custa o chuveiro na tarifa da Enel São Paulo",
     "chave": "calc:chuveiro:ELETROPAULO",
     "decisao": "AJUSTAR",
@@ -1398,5 +1391,12 @@
     "decisao": "AJUSTAR",
     "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o chuveiro elétrico por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 9%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
     "em": "2026-12-25T22:20:26.528566"
+  },
+  {
+    "tema": "O que você precisa saber sobre a sua conta de luz esta semana: Carregador de celular: por que ele precisa ter o selo da Anatel; Quanto custa o ar na tarifa da Equatorial Pará; Quanto custa o ferro na tarifa da Energisa Mato Grosso do Sul",
+    "chave": "longo:achado:carregador-homologado+calc:ar:EQUATORIAL PA+calc:ferro:EMS",
+    "decisao": "AJUSTAR",
+    "correcoes": "",
+    "em": "2026-12-25T22:54:18.431098"
   }
 ]
