@@ -166,5 +166,19 @@
       "instagram": 9,
       "facebook": 0
     }
+  },
+  {
+    "data": "2026-12-28",
+    "youtube": {
+      "inscritos": 10,
+      "views_total": 4918,
+      "videos": 42,
+      "canal_id": "UCIAjQCAHC583ecGiqZ6FTOw",
+      "horas_365d": 12.1
+    },
+    "meta": {
+      "instagram": 9,
+      "facebook": 0
+    }
   }
 ]

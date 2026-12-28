@@ -1,9 +1,10 @@
 {
-  "melhor_horario": "20:30",
+  "melhor_horario": "07:30",
   "multiplicador_categoria": {
-    "entenda_conta": 0.79,
-    "calculadora": 0.53,
-    "seguranca": 1.89
+    "entenda_conta": 0.77,
+    "calculadora": 0.55,
+    "seguranca": 1.99,
+    "solar": 0.75
   },
-  "atualizado_em": "2026-12-21T08:15:20.834756"
+  "atualizado_em": "2026-12-28T08:14:32.457326"
 }
