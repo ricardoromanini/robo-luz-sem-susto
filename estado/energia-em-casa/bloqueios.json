@@ -1,54 +1,5 @@
 [
   {
-    "tema": "Quanto custa o ar na tarifa da Equatorial Alagoas",
-    "chave": "calc:ar:EQUATORIAL AL",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 11%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-11-04T22:25:40.829582"
-  },
-  {
-    "tema": "Quanto custa o ar na tarifa da EDP São Paulo",
-    "chave": "calc:ar:EDP SP",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 9%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [🌐 Pesquisador (internet e padrão brasileiro)] “EDP São Paulo”: A EDP é uma empresa portuguesa e não tem uma filial chamada EDP São Paulo. A empresa de energia elétrica em São Paulo é a Enel Distribuição São Paulo, anteriormente conhecida como Eletropaulo. (fonte: https://pt.wikipedia.org/wiki/EDP). Correção: Substituir EDP São Paulo por Enel Distribuição São Paulo ou outra empresa de energia elétrica brasileira",
-    "em": "2026-11-04T22:30:17.147201"
-  },
-  {
-    "tema": "Quanto custa o airfryer na tarifa da Equatorial Piauí",
-    "chave": "calc:airfryer:EQUATORIAL PI",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [🔎 Checador de fatos] “20”: o número 20 não está no dossiê. Correção: remova ou troque por um número que esteja no dossiê\n- [🔎 Checador de fatos] “A tarifa residencial da Equatorial Energia Alagoas é R$ 0,947 por kWh”: A tarifa mencionada é da Equatorial Piauí, não da Equatorial Energia Alagoas. Correção: A tarifa residencial da Equatorial Piauí é R$ 0,947 por kWh\n- [✍️ Revisor de qualidade] “Quanto gasta a air fryer por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 4%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-11-04T22:35:41.480730"
-  },
-  {
-    "tema": "Quanto custa o chuveiro na tarifa da Enel Rio",
-    "chave": "calc:chuveiro:ENEL RJ",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o chuveiro elétrico por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 9%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-11-04T22:39:00.180407"
-  },
-  {
-    "tema": "Quanto custa o ferro na tarifa da Equatorial Alagoas",
-    "chave": "calc:ferro:EQUATORIAL AL",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ferro de passar por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 11%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [🌐 Pesquisador (internet e padrão brasileiro)] “tarifa residencial convencional da Equatorial Alagoas custa 85 centavos por kWh”: A fonte da Wikipedia sobre a Equatorial Energia Alagoas não fornece informações sobre a tarifa residencial convencional. (fonte: https://pt.wikipedia.org/wiki/Equatorial_Energia_Alagoas). Correção: Verificar a tarifa atual com a Equatorial Energia Alagoas ou a ANEEL.",
-    "em": "2026-11-06T22:11:39.095575"
-  },
-  {
-    "tema": "Quanto custa o ferro na tarifa da Neoenergia Elektro",
-    "chave": "calc:ferro:ELEKTRO",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [🔎 Checador de fatos] “Tarifa residencial convencional da Neoenergia Coelba: R$ 0,892/kWh”: A distribuidora mencionada no dossiê é Neoenergia Elektro (SP), não Neoenergia Coelba. Correção: Tarifa residencial convencional da Neoenergia Elektro (SP): R$ 0,892/kWh\n- [✍️ Revisor de qualidade] “Quanto gasta o ferro de passar por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 8%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-11-06T22:14:11.175721"
-  },
-  {
-    "tema": "Quanto custa o chuveiro na tarifa da Energisa Acre",
-    "chave": "calc:chuveiro:EAC",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o chuveiro elétrico por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 9%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-11-06T22:16:07.874912"
-  },
-  {
     "tema": "Quanto custa o chuveiro na tarifa da EDP São Paulo",
     "chave": "calc:chuveiro:EDP SP",
     "decisao": "AJUSTAR",
@@ -1398,5 +1349,54 @@
     "decisao": "AJUSTAR",
     "correcoes": "- [⚖️ Revisor jurídico e de políticas] “Sua conta tem surpresa? Salve este vídeo para consultar quando a conta chegar. [TELA: Comente e salve este vídeo]”: 12. Correção: Remover a chamada \"Comente\" (ex.: \"Salve este vídeo para consultar quando a conta chegar.\")\n- [✍️ Revisor de qualidade] “Quanto gasta o ferro de passar por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 6%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [✍️ Revisor de qualidade] “Ajuste o tempo de uso, lembre que potência varia por modelo, e evite horário de bandeira.”: Frase um pouco longa e pode ficar confusa na leitura rápida.. Correção: Ajuste o tempo de uso; a potência varia por modelo e evite horários de bandeira.",
     "em": "2026-12-27T22:31:49.603413"
+  },
+  {
+    "tema": "Quanto custa o ferro na tarifa da Equatorial Maranhão",
+    "chave": "calc:ferro:EQUATORIAL MA",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ferro de passar por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 2%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [✍️ Revisor de qualidade] “Você sabe quanto usar o ferro de passar roupa adiciona por mês na sua conta?”: Construção gramatical confusa. Correção: Você sabe quanto o uso do ferro de passar roupa acrescenta à sua conta por mês?\n- [✍️ Revisor de qualidade] “A estimativa apenas da tarifa fica em... R$ 4,57 por mês”: Frase truncada e pouco clara. Correção: A estimativa apenas da tarifa fica em R$ 4,57 por mês",
+    "em": "2026-12-28T22:13:16.161487"
+  },
+  {
+    "tema": "Quanto custa o ar na tarifa da Celesc",
+    "chave": "calc:ar:CELESC",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 2%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [✍️ Revisor de qualidade] “Um modelo de 12.000 BTU gasta cerca de 264 quilowatt-hora em oito horas por noite.”: A frase pode gerar confusão sobre a unidade de medida e o período considerado.. Correção: Um modelo de 12.000 BTU consome aproximadamente 264 kWh por mês, considerando 8 h de uso diário à noite.\n- [✍️ Revisor de qualidade] “BTU”: Sigla não explicada para quem não está familiarizado.. Correção: BTU (British Thermal Unit) – unidade de medida de energia térmica.",
+    "em": "2026-12-28T22:17:00.470465"
+  },
+  {
+    "tema": "Quanto custa o chuveiro na tarifa da Neoenergia Elektro",
+    "chave": "calc:chuveiro:ELEKTRO",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o chuveiro elétrico por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 8%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [✍️ Revisor de qualidade] “Você sabe quanto um único chuveiro de 5.500 watts consome na sua casa todo mês?”: Gancho pode ser mais impactante, usar dado surpreendente. Correção: Sabia que um banho de 15 min com chuveiro de 5,5 kW pode acrescentar até R$ 40 na sua conta por mês?",
+    "em": "2026-12-28T22:21:06.695845"
+  },
+  {
+    "tema": "Quanto custa o ar na tarifa da Energisa Mato Grosso do Sul",
+    "chave": "calc:ar:EMS",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 0%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [✍️ Revisor de qualidade] “Um aparelho de 12 mil BTU, usado 8 horas por noite, consome 264 kilowatt-hora por mês.”: Termos técnicos (BTU, kilowatt‑hora) não são explicados para quem não está familiarizado.. Correção: Adicionar breve explicação, por exemplo: \"BTU é a unidade que mede a capacidade de refrigeração; 1 kWh equivale a 1 kW consumido por 1 hora.\"\n- [✍️ Revisor de qualidade] “A estimativa de custo fica em ... R$ 260,46 por mês, antes de impostos e bandeira.”: Uso de \"bandeira\" no singular, embora o termo correto seja \"bandeiras\" (bandeira tarifária).. Correção: Corrigir para \"antes de impostos e bandeiras\".\n- [✍️ Revisor de qualidade] “Quantas horas o seu ar fica ligado? Salve este vídeo para consultar quando a conta chegar.”: CTA pode ser mais direto e menos genérico.. Correção: \"Quantas horas você deixa o ar‑condicionado ligado? Salve este vídeo e compare na sua próxima conta.\"",
+    "em": "2026-12-28T22:23:48.812830"
+  },
+  {
+    "tema": "Quanto custa o airfryer na tarifa da RGE",
+    "chave": "calc:airfryer:RGE",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [🔎 Checador de fatos] “Na tarifa residencial convencional da RGE, a ANEEL indica noventa e quatro centavos por quilowatt-hora.”: O dossier indica o valor exato de R$ 0,945/kWh (noventa e quatro centavos e cinco milésimos), enquanto o texto afirma apenas noventa e quatro centavos, gerando imprecisão numérica.. Correção: Alterar para \"Na tarifa residencial convencional da RGE, a ANEEL indica noventa e quatro centavos e cinco milésimos por quilowatt-hora (R$ 0,945/kWh).\"\n- [✍️ Revisor de qualidade] “Quanto gasta a air fryer por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 1%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [✍️ Revisor de qualidade] “Sua fritadeira elétrica ligada trinta minutos por dia pode pesar bastante na sua conta mensal.”: Gancho fraco – não prende nos primeiros 2 segundos nem apresenta dado ou pergunta impactante.. Correção: Começar com um dado surpreendente ou pergunta direta, por ex.: \"Deixar a air fryer ligada 30 min por dia pode acrescentar R$ 22 na sua conta de luz.\"\n- [✍️ Revisor de qualidade] “Você sabe quanto sua air fryer consome no fim do mês?... (parágrafo repetitivo)”: Redundância – repete informações já mostradas nas telas, o que pesa no ritmo de um short de 40 s.. Correção: Remover o parágrafo final e manter apenas as cenas com os números; assim o vídeo fica mais dinâmico.",
+    "em": "2026-12-28T22:28:00.160108"
+  },
+  {
+    "tema": "Quanto custa o airfryer na tarifa da Neoenergia Pernambuco",
+    "chave": "calc:airfryer:Neoenergia PE",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta a air fryer por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 2%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [✍️ Revisor de qualidade] “Um aparelho de 1.500 W, ligado trinta minutos diários, consome estimados 22,5 kWh no mês.”: Erro de concordância/gramática. Correção: Um aparelho de 1.500 W, ligado trinta minutos diários, consome aproximadamente 22,5 kWh no mês.",
+    "em": "2026-12-28T22:36:02.200920"
+  },
+  {
+    "tema": "Quanto custa o airfryer na tarifa da Cemig",
+    "chave": "calc:airfryer:CEMIG-D",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta a air fryer por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 2%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
+    "em": "2026-12-28T22:43:21.067391"
   }
 ]
