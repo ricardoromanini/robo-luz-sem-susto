@@ -1,40 +1,5 @@
 [
   {
-    "tema": "Quanto custa o chuveiro na tarifa da EDP São Paulo",
-    "chave": "calc:chuveiro:EDP SP",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o chuveiro elétrico por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 10%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [🌐 Pesquisador (internet e padrão brasileiro)] “EDP São Paulo”: A EDP é uma empresa portuguesa e não tem uma filial chamada EDP São Paulo. A empresa de energia elétrica em São Paulo é a Enel Distribuição São Paulo, anteriormente conhecida como Eletropaulo. (fonte: https://pt.wikipedia.org/wiki/EDP). Correção: Substituir EDP São Paulo por Enel Distribuição São Paulo ou outra empresa de energia elétrica brasileira.",
-    "em": "2026-11-06T22:18:50.126625"
-  },
-  {
-    "tema": "Quanto custa o ferro na tarifa da CEA Equatorial",
-    "chave": "calc:ferro:CEA",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ferro de passar por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 12%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-11-06T22:23:02.040751"
-  },
-  {
-    "tema": "Quanto custa o airfryer na tarifa da EDP São Paulo",
-    "chave": "calc:airfryer:EDP SP",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta a air fryer por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 8%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [🌐 Pesquisador (internet e padrão brasileiro)] “EDP São Paulo”: A EDP é uma empresa portuguesa e não tem uma filial chamada EDP São Paulo. No Brasil, a empresa é conhecida como EDP Brasil. (fonte: https://pt.wikipedia.org/wiki/EDP). Correção: EDP Brasil",
-    "em": "2026-11-06T22:26:56.177574"
-  },
-  {
-    "tema": "Quanto custa o ar na tarifa da Copel",
-    "chave": "calc:ar:COPEL-DIS",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 5%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-11-06T22:29:39.093256"
-  },
-  {
-    "tema": "Quanto custa o chuveiro na tarifa da Enel São Paulo",
-    "chave": "calc:chuveiro:ELETROPAULO",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o chuveiro elétrico por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 11%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-11-06T22:33:07.346022"
-  },
-  {
     "tema": "O que você precisa saber sobre a sua conta de luz esta semana: Criança em casa: o protetor de tomada custa pouco e evita choque; Troque o benjamim: o que olhar antes de ligar vários aparelhos na mesma tomada; Carregador de celular: por que ele precisa ter o selo da Anatel",
     "chave": "longo:achado:protetor-tomada+achado:filtro-linha-no-lugar-do-benjamim+achado:carregador-homologado",
     "decisao": "AJUSTAR",
@@ -1398,5 +1363,40 @@
     "decisao": "AJUSTAR",
     "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta a air fryer por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 2%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
     "em": "2026-12-28T22:43:21.067391"
+  },
+  {
+    "tema": "Quanto custa o chuveiro na tarifa da Energisa Acre",
+    "chave": "calc:chuveiro:EAC",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o chuveiro elétrico por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 13%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
+    "em": "2026-12-29T22:11:49.881023"
+  },
+  {
+    "tema": "Quanto custa o airfryer na tarifa da Neoenergia Cosern",
+    "chave": "calc:airfryer:COSERN",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta a air fryer por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 5%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
+    "em": "2026-12-29T22:14:49.483879"
+  },
+  {
+    "tema": "Quanto custa o chuveiro na tarifa da CEEE Equatorial",
+    "chave": "calc:chuveiro:CEEE-D",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o chuveiro elétrico por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 8%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
+    "em": "2026-12-29T22:17:14.984185"
+  },
+  {
+    "tema": "Quanto custa o airfryer na tarifa da Amazonas Energia",
+    "chave": "calc:airfryer:Âmbar Amazonas",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta a air fryer por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 5%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
+    "em": "2026-12-29T22:20:12.475915"
+  },
+  {
+    "tema": "Quanto custa o ar na tarifa da Cemig",
+    "chave": "calc:ar:CEMIG-D",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 6%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
+    "em": "2026-12-29T22:23:35.328262"
   }
 ]
