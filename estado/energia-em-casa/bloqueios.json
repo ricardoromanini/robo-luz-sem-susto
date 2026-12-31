@@ -1,68 +1,5 @@
 [
   {
-    "tema": "O que você precisa saber sobre a sua conta de luz esta semana: Criança em casa: o protetor de tomada custa pouco e evita choque; Troque o benjamim: o que olhar antes de ligar vários aparelhos na mesma tomada; Carregador de celular: por que ele precisa ter o selo da Anatel",
-    "chave": "longo:achado:protetor-tomada+achado:filtro-linha-no-lugar-do-benjamim+achado:carregador-homologado",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “498 palavras”: texto curto demais para o formato (498 palavras; mínimo 650). Correção: desenvolva mais: explique o dado, dê contexto e uma dica prática usando o dossiê",
-    "em": "2026-11-06T22:42:50.256695"
-  },
-  {
-    "tema": "O que você precisa saber sobre a sua conta de luz esta semana: Quanto custa o chuveiro na tarifa da Celesc; Raio na rede queima aparelho? O DPS é a peça que segura o surto",
-    "chave": "longo:calc:chuveiro:CELESC+achado:dps-protetor-surto",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “470 palavras”: texto curto demais para o formato (470 palavras; mínimo 650). Correção: desenvolva mais: explique o dado, dê contexto e uma dica prática usando o dossiê",
-    "em": "2026-11-06T22:46:36.658864"
-  },
-  {
-    "tema": "Quanto custa o ferro na tarifa da Copel",
-    "chave": "calc:ferro:COPEL-DIS",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ferro de passar por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 3%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-11-07T22:12:26.649134"
-  },
-  {
-    "tema": "Quanto custa o ferro na tarifa da CPFL Paulista",
-    "chave": "calc:ferro:CPFL-PAULISTA",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [🔎 Checador de fatos] “quase R$ 4”: o cálculo apresentado no texto resulta em R$ 3,80, não R$ 4. Correção: subir sua conta em cerca de R$ 3,80\n- [✍️ Revisor de qualidade] “Quanto gasta o ferro de passar por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 14%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-11-07T22:15:50.108901"
-  },
-  {
-    "tema": "Quanto custa o ar na tarifa da Copel",
-    "chave": "calc:ar:COPEL-DIS",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [⚖️ Revisor jurídico e de políticas] “Deixar o ar‑condicionado ligado 8 horas por noite pode aumentar sua conta em R$ 202,75?”: 1. Código de Defesa do Consumidor (arts. 31 e 37). Correção: Deixar o ar‑condicionado ligado 8 horas por noite pode gerar cerca de R$ 202,75 mensais, antes de impostos, na tarifa residencial convencional da Copel.\n- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 5%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-11-07T22:18:51.964724"
-  },
-  {
-    "tema": "Quanto custa o ferro na tarifa da Neoenergia Coelba",
-    "chave": "calc:ferro:COELBA",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [⚖️ Revisor jurídico e de políticas] “rouba”: acusação/termo ofensivo (risco de difamação). Correção: remova ou reescreva este trecho\n- [✍️ Revisor de qualidade] “Quanto gasta o ferro de passar por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 9%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-11-07T22:21:14.269072"
-  },
-  {
-    "tema": "Quanto custa o airfryer na tarifa da CPFL Paulista",
-    "chave": "calc:airfryer:CPFL-PAULISTA",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta a air fryer por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 7%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-11-07T22:24:35.807616"
-  },
-  {
-    "tema": "Quanto custa o airfryer na tarifa da RGE",
-    "chave": "calc:airfryer:RGE",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [🔎 Checador de fatos] “20”: o número 20 não está no dossiê. Correção: remova ou troque por um número que esteja no dossiê\n- [🔎 Checador de fatos] “Sua air fryer pode estar adicionando mais de R$ 20 na conta mensal?”: O texto diz 'mais de R$ 20', mas o cálculo apresentado é de R$ 21,25, antes de impostos e bandeira. Isso pode levar a uma interpretação errada sobre o custo real.. Correção: Sua air fryer pode estar adicionando cerca de R$ 21,25 na tarifa básica da conta mensal, antes de impostos e bandeira.\n- [🔎 Checador de fatos] “A tarifa residencial da Neoenergia Coelba é R$ 0,945/kWh”: O dossiê menciona a tarifa da RGE (RS), não da Neoenergia Coelba. A tarifa pode variar entre distribuidoras.. Correção: A tarifa residencial convencional, sem impostos e sem bandeira, é de R$ 0,945/kWh, de acordo com a ANEEL, para a RGE (RS).\n- [✍️ Revisor de qualidade] “Quanto gasta a air fryer por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 10%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
-    "em": "2026-11-07T22:27:42.813254"
-  },
-  {
-    "tema": "Quanto custa o chuveiro na tarifa da Neoenergia Elektro",
-    "chave": "calc:chuveiro:ELEKTRO",
-    "decisao": "AJUSTAR",
-    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o chuveiro elétrico por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 12%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [🌐 Pesquisador (internet e padrão brasileiro)] “Neoenergia Elektro”: A empresa mencionada no texto é a Neoenergia Coelba, não Neoenergia Elektro (fonte: https://pt.wikipedia.org/wiki/Neoenergia_Coelba). Correção: Neoenergia Coelba",
-    "em": "2026-11-07T22:29:46.701133"
-  },
-  {
     "tema": "Quanto custa o airfryer na tarifa da Cemig",
     "chave": "calc:airfryer:CEMIG-D",
     "decisao": "AJUSTAR",
@@ -1398,5 +1335,68 @@
     "decisao": "AJUSTAR",
     "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 6%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
     "em": "2026-12-29T22:23:35.328262"
+  },
+  {
+    "tema": "Quanto custa o ferro na tarifa da Neoenergia Pernambuco",
+    "chave": "calc:ferro:Neoenergia PE",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ferro de passar por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 5%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
+    "em": "2026-12-30T22:25:19.525020"
+  },
+  {
+    "tema": "Quanto custa o airfryer na tarifa da Celesc",
+    "chave": "calc:airfryer:CELESC",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta a air fryer por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 2%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
+    "em": "2026-12-30T22:30:22.743274"
+  },
+  {
+    "tema": "Quanto custa o ferro na tarifa da CPFL Paulista",
+    "chave": "calc:ferro:CPFL-PAULISTA",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [⚖️ Revisor jurídico e de políticas] “rouba”: acusação/termo ofensivo (risco de difamação). Correção: remova ou reescreva este trecho\n- [✍️ Revisor de qualidade] “Quanto gasta o ferro de passar por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 10%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
+    "em": "2026-12-30T22:35:24.476583"
+  },
+  {
+    "tema": "Quanto custa o airfryer na tarifa da Celesc",
+    "chave": "calc:airfryer:CELESC",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta a air fryer por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 4%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
+    "em": "2026-12-30T22:40:55.392063"
+  },
+  {
+    "tema": "Quanto custa o airfryer na tarifa da Equatorial Alagoas",
+    "chave": "calc:airfryer:EQUATORIAL AL",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta a air fryer por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 4%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê",
+    "em": "2026-12-30T22:45:28.712218"
+  },
+  {
+    "tema": "Quanto custa o ar na tarifa da Equatorial Goiás",
+    "chave": "calc:ar:EQUATORIAL GO",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 2%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: Gancho fraco; a pergunta é genérica e não cria urgência nos primeiros 2 s. Correção: Começar com um dado impactante, ex.: \"Seu ar‑condicionado pode estar tirando R$ 250 da sua conta todo mês\"\n- [✍️ Revisor de qualidade] “Usando 1.100 W 8 h, o ar consome 264 kWh, custando R$ 251,96 na Equatorial Goiás antes de impostos. [TELA: 264 kWh → R$ 251,96]”: Informação repetida em várias partes do roteiro, aumentando o tempo e diluindo o ritmo. Correção: Manter o cálculo em apenas uma cena e remover repetições posteriores\n- [✍️ Revisor de qualidade] “A tarifa residencial convencional está em R$ 0,954/kWh, sem impostos.\nUm aparelho de 1.100 W funcionando 8 h gera 264 kWh, resultando em cerca de R$ 252 por mês antes de impostos.\nLembre‑se de conferir a etiqueta, pois a potência varia por modelo.\nFonte: ANEEL.”: Roteiro excede o tempo de 40 s para short; contém mais de três ideias em sequência. Correção: Dividir em no máximo 3 cenas: (1) dado impactante, (2) cálculo rápido, (3) dica prática (etiqueta/tempo)\n- [✍️ Revisor de qualidade] “Qual foi o consumo do seu ar? Salve este vídeo para consultar quando a conta chegar. [TELA: Comente seu consumo]”: CTA pede",
+    "em": "2026-12-30T22:50:41.161553"
+  },
+  {
+    "tema": "Quanto custa o ar na tarifa da Equatorial Alagoas",
+    "chave": "calc:ar:EQUATORIAL AL",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [✍️ Revisor de qualidade] “Quanto gasta o ar-condicionado por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 0%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [✍️ Revisor de qualidade] “duzentos e sessenta e quatro quilowatts-hora”: Uso incorreto de plural; o termo correto é \"quilowatt‑hora\" (singular) ou \"kWh\". Correção: duzentos e sessenta e quatro quilowatt‑hora\n- [✍️ Revisor de qualidade] “duzentos e vinte quatro reais e setenta e sete centavos”: Falta de conjunção \"e\" entre \"vinte\" e \"quatro\". Correção: duzentos e vinte e quatro reais e setenta e sete centavos",
+    "em": "2026-12-30T22:54:10.403848"
+  },
+  {
+    "tema": "Quanto custa o chuveiro na tarifa da Energisa Acre",
+    "chave": "calc:chuveiro:EAC",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [🔎 Checador de fatos] “36”: o número 36 não está no dossiê. Correção: remova ou troque por um número que esteja no dossiê\n- [🔎 Checador de fatos] “74”: o número 74 não está no dossiê. Correção: remova ou troque por um número que esteja no dossiê\n- [✍️ Revisor de qualidade] “Quanto gasta o chuveiro elétrico por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 9%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [✍️ Revisor de qualidade] “Essa é uma estimativa para a tarifa residencial sem impostos (ICMS, PIS/Cofins) e sem bandeira tarifária. O valor real na sua conta pode variar conforme o modelo e os impostos do seu estado.”: Informação repetida do parágrafo anterior, gera redundância no vídeo de 40 s.. Correção: Remover ou condensar essa frase, por exemplo: \"Valor final varia com impostos e bandeira tarifária.\"",
+    "em": "2026-12-30T22:59:03.976390"
+  },
+  {
+    "tema": "Quanto custa o airfryer na tarifa da Enel Rio",
+    "chave": "calc:airfryer:ENEL RJ",
+    "decisao": "AJUSTAR",
+    "correcoes": "- [🔎 Checador de fatos] “Esse aparelho de mil e quinhentos Watts gera um consumo estimado de vinte e dois kWh.”: O dossiê (F3) indica consumo estimado de 22,5 kWh por mês; o texto afirma 22 kWh sem indicar que é arredondamento, gerando informação imprecisa.. Correção: Alterar para \"... gera um consumo estimado de vinte e dois vírgula cinco kWh (22,5 kWh) por mês\" ou indicar que é valor aproximado.\n- [✍️ Revisor de qualidade] “Quanto gasta a air fryer por mês na conta de luz? Fizemos a conta”: muito parecido com um post anterior (semelhança 1%). Correção: mude a estrutura, o gancho e o ângulo; traga outro aspecto do dossiê\n- [✍️ Revisor de qualidade] “Esse aparelho de mil e quinhentos Watts gera um consumo estimado de vinte e dois kWh.”: Inconsistência numérica – o cálculo posterior usa 22,5 kWh.. Correção: Esse aparelho de mil e quinhentos watts gera um consumo estimado de vinte e dois vírgula cinco kWh.\n- [✍️ Revisor de qualidade] “Na tarifa residencial convencional da Enel Rio (R$ 1,061/kWh)”: Valor da tarifa divergente do apresentado antes (R$ 1,06/kWh).. Correção: Na tarifa residencial convencional da Enel Rio (R$ 1,06/kWh)",
+    "em": "2026-12-30T23:02:07.190920"
   }
 ]
